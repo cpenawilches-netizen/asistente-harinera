@@ -1,0 +1,63 @@
+{
+  "activa": true,
+  "etiqueta": "Simulación del piloto",
+  "nota": "Datos de ejemplo creados para la demostración académica, coherentes con las horas del seguimiento. No son registros reales de Harinera del Valle.",
+  "periodo": "Semana del 17 al 21 de noviembre de 2026 (simulada)",
+  "intervalo_referencia_h": 250,
+  "horas_desde_ultimo_preventivo": {
+    "COMBUSTION 30": 210,
+    "COMBUSTION 60": 120,
+    "COMBUSTION 596": 245,
+    "ELECTRICA 1 B&R": 90,
+    "ELECTRICA E&M": 60
+  },
+  "inspecciones": [
+    {
+      "equipo": "Montacargas 1 (COMBUSTION 30)",
+      "resultado": "Conforme",
+      "detalle": "Sin hallazgos. Niveles, frenos, luces y alarma de reversa correctos."
+    },
+    {
+      "equipo": "Montacargas 2 (COMBUSTION 60)",
+      "resultado": "Con observación",
+      "detalle": "Desgaste leve en llantas traseras; seguir en la próxima inspección."
+    },
+    {
+      "equipo": "Montacargas 3 (COMBUSTION 596)",
+      "resultado": "Con observación",
+      "detalle": "Fuga leve de aceite hidráulico en el cilindro de inclinación; revisar en el próximo preventivo."
+    },
+    {
+      "equipo": "Montacargas 4 (ELECTRICA 1 B&R)",
+      "resultado": "Conforme",
+      "detalle": "Batería al 85% al iniciar turno; bornes limpios."
+    },
+    {
+      "equipo": "Montacargas 5 (ELECTRICA E&M)",
+      "resultado": "Corregido",
+      "detalle": "Alarma de reversa intermitente; se ajustó el conector el mismo día."
+    },
+    {
+      "equipo": "Báscula Fairbanks",
+      "resultado": "Conforme",
+      "detalle": "Cero estable 5 de 5 días; prueba con peso conocido de 1.000 kg leyó 1.000 kg. Pendiente limpieza del foso."
+    },
+    {
+      "equipo": "Puerta vehicular corrediza",
+      "resultado": "Con observación",
+      "detalle": "Fotoceldas funcionan. Residuos en el riel 2 de 5 días; apertura promedio de 18 s y unos 180 ciclos al día."
+    }
+  ],
+  "indicadores": {
+    "equipo": "Montacargas 3 (COMBUSTION 596), mes simulado",
+    "horas_requeridas": 300,
+    "horas_indisponibles": 10.5,
+    "horas_operacion": 280,
+    "fallas_confirmadas": 2,
+    "horas_reparacion": 7,
+    "preventivos_programados": 5,
+    "preventivos_realizados": 4,
+    "alertas_revisadas": 10,
+    "alertas_utiles": 7
+  }
+}

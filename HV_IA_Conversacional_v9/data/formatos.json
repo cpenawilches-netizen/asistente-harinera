@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "fecha": "27-nov-2026",
+  "manual": "Manual de mantenimiento del proyecto",
+  "formatos": [
+    {
+      "id": "F-HV-01",
+      "ficha": "HV-60",
+      "equipo": "montacargas de combustión",
+      "nombre": "Inspección preoperacional de montacargas de combustión",
+      "titulo_formato": "INSPECCIÓN DE MONTACARGA DE COMBUSTIÓN",
+      "cuando": "antes de cada turno",
+      "encabezado": [["Fecha", "Serie"], ["Marca", "Horómetro de inicio"], ["Modelo", "Horómetro de final"]],
+      "turnos": true,
+      "seccion": "PARTE EXTERNA",
+      "items": [
+        ["Espejos", "Sin roturas, sin manchas y ajustado"],
+        ["Luces", "Funcionamiento adecuado, cubierta sin rotura, bombillas o leds no fundidos"],
+        ["Alarma de reversa", "Funcionamiento"],
+        ["Estado de las horquillas/uñas", "En buenas condiciones sin fisuras o dobladas"],
+        ["Extintor de incendio", "Extintor / Recargado / Revisado"],
+        ["Llantas", "Verificar su estado, profundidad del labrado y presión"],
+        ["Cilindros de elevación e inclinación", "Libres de escape o daños"],
+        ["Tanque de combustible", "Sin fugas con tapa ajustada"],
+        ["Fuente de energía", "Sin rajaduras / aislada adecuadamente"],
+        ["Conexiones eléctricas", "Firmes y en buen estado"],
+        ["Nivel agua/refrigeración", "Nivel correcto / mangueras sin fugas"],
+        ["Niveles de aceite motor / hidráulico", "Niveles de acuerdo al fabricante sin fugas"],
+        ["Vidrio parabrisas / vidrios ventanas", "Sin roturas / manchas / distorsiones"],
+        ["Plumillas limpiavidrios / motor lavaparabrisas", "Mínimo dos / empaque sin desgastes / funcionando"],
+        ["Estado de la cabina del operador", "Protegida y en buen estado en general"],
+        ["Cinturones de seguridad", "Dos de 3 puntos de apoyo"],
+        ["Pito", "Verificar funcionamiento"],
+        ["Timón o volante", "Funcionando en perfectas condiciones"],
+        ["Palancas de mandos de la torre", "Funcionando en perfectas condiciones"],
+        ["Frenos", "Pedales con antideslizante / nivel de líquido de acuerdo al fabricante"]
+      ],
+      "plan": [
+        ["Antes de cada turno", "Inspección preoperacional con este formato", "Operario"],
+        ["Cada 250 horas", "Cambio de aceite y filtro de motor, lubricación general, revisión de frenos, cadenas, horquillas, llantas y tornillería", "Mantenimiento"],
+        ["Cada 500 horas", "Filtros de aire y combustible, sistema hidráulico (mangueras y cilindros), enfriamiento y escape", "Mantenimiento"],
+        ["Cada 1.000 horas o una vez al año", "Cambio de aceite hidráulico y su filtro, aceite de transmisión y diferencial, revisión completa de mástil y cadenas", "Mantenimiento / proveedor"]
+      ],
+      "fuera_de_servicio": "Si hay frenos o dirección que no responden, fugas de combustible o aceite, horquillas fisuradas, llantas cortadas, o fallan pito, luces o alarma de reversa: no se opera, se marca «Fuera de servicio», se retira la llave y se reporta a mantenimiento."
+    },
+    {
+      "id": "F-HV-02",
+      "ficha": "HV-61",
+      "equipo": "montacargas eléctrico",
+      "nombre": "Inspección preoperacional de montacargas eléctrico",
+      "titulo_formato": "INSPECCIÓN DE MONTACARGA ELÉCTRICO",
+      "cuando": "antes de cada turno",
+      "encabezado": [["Fecha", "Serie"], ["Marca", "Horómetro de inicio"], ["Modelo", "Horómetro de final"]],
+      "turnos": true,
+      "seccion": "PARTE EXTERNA",
+      "items": [
+        ["Espejos", "Sin roturas, sin manchas y ajustado"],
+        ["Luces", "Funcionamiento adecuado, cubierta sin rotura, bombillas o leds no fundidos"],
+        ["Estado de las horquillas/uñas", "En buenas condiciones sin fisuras o dobladas"],
+        ["Extintor de incendio", "Extintor / Recargado / Revisado"],
+        ["Llantas", "Verificar su estado"],
+        ["Cilindros de elevación e inclinación", "Libres de escape o daños"],
+        ["Batería", "En buenas condiciones, estado del líquido"],
+        ["Fuente de energía", "Sin rajaduras / aislada adecuadamente"],
+        ["Conexiones eléctricas", "Firmes y en buen estado"],
+        ["Nivel de aceite hidráulico", "Niveles de acuerdo al fabricante sin fugas"],
+        ["Estado de la cabina del operador", "Protegida y en buen estado en general"],
+        ["Pito", "Verificar funcionamiento"],
+        ["Timón o volante", "Funcionando en perfectas condiciones"],
+        ["Alarma de reversa", "Funcionamiento"],
+        ["Palancas de mandos de la torre", "Funcionando en perfectas condiciones"],
+        ["Frenos / contramarcha", "Verificar funcionamiento"]
+      ],
+      "plan": [
+        ["Antes de cada turno", "Inspección preoperacional con este formato", "Operario"],
+        ["Diario", "Carga de batería en ciclo completo; en plomo-ácido, revisar nivel de agua tras la carga", "Operario"],
+        ["Cada 250 horas", "Lubricación general, revisión de frenos, cadenas, horquillas, llantas y tornillería", "Mantenimiento"],
+        ["Cada 500 horas", "Contactores, cableado, motores y sistema hidráulico", "Mantenimiento"],
+        ["Cada 1.000 horas o una vez al año", "Cambio de aceite hidráulico y filtro, revisión completa de mástil, cadenas y batería", "Mantenimiento / proveedor"]
+      ],
+      "fuera_de_servicio": "Si la batería tiene cables expuestos o derrames, fallan frenos, dirección, pito o alarma de reversa, o las horquillas están dañadas: no se opera, se marca «Fuera de servicio» y se reporta a mantenimiento."
+    },
+    {
+      "id": "F-HV-03",
+      "ficha": "HV-62",
+      "equipo": "puerta vehicular corrediza",
+      "nombre": "Inspección preoperacional de puerta vehicular corrediza",
+      "titulo_formato": "INSPECCIÓN DE PUERTA VEHICULAR CORREDIZA",
+      "cuando": "una vez al día, al iniciar la jornada",
+      "encabezado": [["Fecha", "Ubicación"], ["Marca motor", "Contador de ciclos (inicio)"], ["Modelo", "Tiempo de apertura (s)"]],
+      "turnos": false,
+      "seccion": "VERIFICACIÓN DE LA PUERTA",
+      "items": [
+        ["Riel inferior", "Limpio, sin piedras, tierra ni objetos; sin deformaciones"],
+        ["Ruedas / rodachines", "Giran sin ruido, sin desgaste ni juego visible"],
+        ["Guías superiores", "Firmes; la hoja se desplaza alineada, sin rozar"],
+        ["Hoja de la puerta", "Sin golpes, soldaduras sin fisuras, malla o lámina completa"],
+        ["Cremallera y piñón", "Completa, tornillos ajustados, sin dientes rotos"],
+        ["Motor-reductor", "Sin ruidos anormales, sin olor a quemado, tapa cerrada"],
+        ["Fotoceldas", "Limpias; al cortar el haz la puerta se detiene o se devuelve"],
+        ["Borde de seguridad (antiaplastamiento)", "Al presionarlo la puerta se detiene"],
+        ["Finales de carrera / topes", "La puerta para en su punto sin golpear"],
+        ["Luz o baliza de advertencia", "Enciende mientras la puerta se mueve"],
+        ["Control remoto y pulsadores", "Responden a la primera orden"],
+        ["Desbloqueo manual de emergencia", "Llave disponible y desbloqueo funcionando"],
+        ["Tiempo de apertura", "Dentro del tiempo normal (registrar segundos)"],
+        ["Señalización", "Avisos visibles y en buen estado"]
+      ],
+      "plan": [
+        ["Diario", "Inspección preoperacional con este formato", "Vigilancia / operario"],
+        ["Mensual", "Limpieza profunda del riel, revisión de ruedas y guías, lubricación de cremallera y piñón, prueba de fotoceldas y borde de seguridad", "Mantenimiento"],
+        ["Trimestral", "Ajuste de finales de carrera y fuerza del motor, revisión de tornillería, anclajes y batería de respaldo", "Mantenimiento"],
+        ["Semestral", "Revisión eléctrica del tablero y tarjeta de control, conexiones y puesta a tierra", "Mantenimiento eléctrico"],
+        ["Anual", "Mantenimiento general del motor-reductor y rodamientos de ruedas por técnico especializado", "Proveedor"]
+      ],
+      "fuera_de_servicio": "Si las fotoceldas o el borde de seguridad no detienen la puerta, la puerta se descarrila o queda floja, el motor se recalienta o hay cables expuestos: se deja en modo manual o bloqueada, se señaliza y se reporta a mantenimiento."
+    },
+    {
+      "id": "F-HV-04",
+      "ficha": "HV-63",
+      "equipo": "báscula camionera Fairbanks",
+      "nombre": "Inspección preoperacional de báscula camionera Fairbanks",
+      "titulo_formato": "INSPECCIÓN DE BÁSCULA CAMIONERA FAIRBANKS",
+      "cuando": "una vez al día, antes del primer pesaje",
+      "encabezado": [["Fecha", "Capacidad"], ["Marca", "Lectura en cero (kg)"], ["Modelo indicador", "Peso de referencia (kg)"]],
+      "turnos": false,
+      "seccion": "VERIFICACIÓN DE LA BÁSCULA",
+      "items": [
+        ["Indicador de peso", "Enciende, pantalla legible, sin mensajes de error"],
+        ["Cero sin carga", "Marca cero estable sin carga"],
+        ["Plataforma", "Limpia, sin harina, barro ni piedras acumuladas; sin fisuras"],
+        ["Bordes y espacio con el foso", "Libres; la plataforma no roza con nada"],
+        ["Rampas de acceso", "Sin desniveles, huecos ni objetos"],
+        ["Topes / parachoques", "Completos y ajustados"],
+        ["Cajas de unión", "Tapadas, secas, sin humedad ni corrosión"],
+        ["Cables de celdas de carga", "Sin cortes, protegidos y bien conectados"],
+        ["Drenaje del foso", "Sin agua acumulada"],
+        ["Comunicación con el sistema", "El peso llega al computador o software"],
+        ["Sellos metrológicos", "Intactos"],
+        ["Certificado de calibración", "Vigente y a la vista"],
+        ["Señalización de velocidad y sentido", "Visible y en buen estado"]
+      ],
+      "plan": [
+        ["Diario", "Inspección preoperacional con este formato", "Operador de báscula"],
+        ["Semanal", "Limpieza bajo la plataforma y del foso; revisión de topes y drenaje", "Operador / mantenimiento"],
+        ["Mensual", "Prueba con un peso o vehículo de referencia conocido; revisión de cajas de unión y cables de celdas", "Mantenimiento"],
+        ["Semestral", "Revisión de celdas de carga, estructura y nivelación de la plataforma", "Mantenimiento / proveedor"],
+        ["Anual", "Calibración con pesas patrón por laboratorio acreditado, con certificado", "Laboratorio acreditado"]
+      ],
+      "fuera_de_servicio": "Si el cero no es estable, aparece un error que no se corrige al limpiar, hay cables dañados o la prueba con peso de referencia sale fuera de tolerancia: no se pesa, se reporta y se usa otra báscula."
+    }
+  ]
+}

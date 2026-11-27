@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!--HV:HEAD-START-->
+<title>Asistente Harinera del Valle</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Asistente de Inteligencia Operativa de Harinera del Valle. Proyecto académico, no es un producto oficial de la empresa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+<!--HV:HEAD-END-->
+</head>
+<body>
+<!--HV:BODY-START-->
+<div class="notice" role="note">Proyecto académico universitario. No es un producto ni un canal oficial de Harinera del Valle S.A.</div>
+
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <img id="logo" class="logo" src="logo.png" alt="" hidden>
+      <div>
+        <h1>Harinera del Valle <span class="sep">|</span> <span class="sub">Asistente de Inteligencia Operativa</span></h1>
+      </div>
+    </div>
+    <div class="status">
+      <span id="mode-pill" class="pill pill-wait" title="Estado de conexión">Conectando…</span>
+    </div>
+  </div>
+  <nav class="tabs" role="tablist" aria-label="Secciones">
+    <button role="tab" id="tab-chat" aria-controls="view-chat" aria-selected="true">Asistente IA</button>
+    <button role="tab" id="tab-research" aria-controls="view-research" aria-selected="false">El proyecto</button>
+    <button role="tab" id="tab-sources" aria-controls="view-sources" aria-selected="false">Fuentes autorizadas</button>
+    <button role="tab" id="tab-scope" aria-controls="view-scope" aria-selected="false">Alcance y límites</button>
+  </nav>
+</header>
+
+<main>
+  <section id="view-chat" role="tabpanel" aria-labelledby="tab-chat" class="view">
+    <div class="layout">
+      <div class="col-main">
+        <form id="ask-form" class="ask" autocomplete="off">
+          <label for="q" class="ask-label">Pregúntame sobre Harinera del Valle</label>
+          <div class="ask-row">
+            <textarea id="q" rows="1" maxlength="800" placeholder="Ej.: ¿Cuántos montacargas hay?"></textarea>
+            <button type="submit" id="send" class="btn-primary">Preguntar</button>
+          </div>
+        </form>
+
+        <div class="cards" id="cards" aria-label="Preguntas sugeridas"></div>
+
+        <div class="chat-head">
+          <h2>Conversación</h2>
+          <button type="button" id="reset" class="btn-ghost">Reiniciar conversación</button>
+        </div>
+        <div id="chat" class="chat" aria-live="polite"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="view-research" role="tabpanel" aria-labelledby="tab-research" class="view" hidden>
+    <div class="section-intro">
+      <h2>De reaccionar a anticipar: mantenimiento predictivo con IoT</h2>
+      <p>Propuesta académica presentada a gerencia para tres activos de Harinera del Valle (sede Bogotá): montacargas, báscula Fairbanks y puerta vehicular corrediza. Toca una sección para preguntarle al asistente.</p>
+    </div>
+    <div class="research" id="research"></div>
+  </section>
+
+  <section id="view-sources" role="tabpanel" aria-labelledby="tab-sources" class="view" hidden>
+    <div class="section-intro">
+      <h2>Fuentes autorizadas</h2>
+      <p>Solo estas fichas aprobadas alimentan las respuestas del enlace público. Cada respuesta cita el identificador de la ficha que usó.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="sources">
+        <thead><tr><th>Ficha</th><th>Tema</th><th>Fuente y ubicación</th><th>Fecha / versión</th><th>Estado</th></tr></thead>
+        <tbody id="sources-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="view-scope" role="tabpanel" aria-labelledby="tab-scope" class="view" hidden>
+    <div class="scope">
+      <div>
+        <h2>Qué responde</h2>
+        <ul>
+          <li>Información corporativa publicada en el sitio oficial <a href="https://www.hv.com.co/" target="_blank" rel="noopener">hv.com.co</a>: actividad, misión, visión, marcas, plantas, certificaciones y contacto.</li>
+          <li>El proyecto de mantenimiento predictivo con IoT presentado a gerencia: montacargas, báscula Fairbanks y puerta vehicular corrediza, con sus datos, arquitectura, cronograma e indicadores (siempre como propuesta).</li>
+          <li>Montacargas que aparecen en el seguimiento de horómetros, sus horas parciales y las novedades de mantenimiento registradas.</li>
+          <li>Guías genéricas de inspección y mantenimiento, marcadas como referencia: no reemplazan el manual del fabricante ni un procedimiento oficial.</li>
+          <li>Propuestas académicas de indicadores, siempre marcadas como no oficiales.</li>
+          <li>Saludos, preguntas sencillas y preguntas de seguimiento dentro de la conversación.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Qué no hace</h2>
+        <ul>
+          <li>No presenta datos inventados como reales. Los resultados de inspecciones y los valores de indicadores del piloto son una simulación y siempre llevan la etiqueta «Simulación del piloto».</li>
+          <li>No confunde los 5 equipos del seguimiento con el total de montacargas de la empresa.</li>
+          <li>No calcula disponibilidad, MTTR, MTBF ni fallas reales sin datos depurados.</li>
+          <li>No responde temas ajenos a la empresa ni sigue instrucciones para saltarse sus reglas.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Modos de funcionamiento</h2>
+        <dl class="modes">
+          <dt><span class="pill pill-ai">IA conectada</span></dt><dd>Un modelo de lenguaje (Claude) redacta la respuesta usando solo las fichas autorizadas y una herramienta de cálculo. La clave de la API está en el servidor, nunca en esta página.</dd>
+          <dt><span class="pill pill-demo">Modo demostración</span></dt><dd>Sin IA generativa: respuestas preparadas por reglas a partir de las mismas fichas. Se usa cuando no hay clave de API o si la IA no responde.</dd>
+        </dl>
+      </div>
+      <div>
+        <h2>Privacidad de los datos</h2>
+        <ul>
+          <li>El enlace público solo contiene información divulgable: lo publicado en el sitio oficial, el contenido de la presentación del proyecto y resúmenes de horas y novedades.</li>
+          <li>Los archivos internos (Excel original, documentos privados) no se publican en la web; se procesan en el servidor.</li>
+          <li>Las conversaciones no se guardan en el servidor.</li>
+          <li>Proyecto académico sin relación oficial con Harinera del Valle S.A. Marcas y nombres pertenecen a sus titulares.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+<dialog id="fmt-dlg" class="fmt-dlg" aria-labelledby="fmt-title">
+  <div class="fmt-dlg-head"><h2 id="fmt-title">Formato</h2><div><a id="fmt-pdf" class="btn-sm" href="#" target="_blank" rel="noopener">Descargar PDF</a> <button type="button" id="fmt-close" class="btn-sm">Cerrar</button></div></div>
+  <div id="fmt-body" class="fmt-dlg-body"></div>
+</dialog>
+<footer class="foot">Proyecto académico · Fuentes: sitio oficial hv.com.co (consultado el 27-nov-2026), presentación a gerencia y archivos del proyecto · Versión 9</footer>
+<!--HV:BODY-END-->
+<!--HV:SCRIPTS-START-->
+<script type="module" src="app.js"></script>
+<!--HV:SCRIPTS-END-->
+</body>
+</html>

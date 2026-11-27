@@ -1,0 +1,1146 @@
+{
+  "version": "5.0",
+  "actualizado": "2026-11-27",
+  "nota": "Base documental aprobada del Asistente de Inteligencia Operativa de Harinera del Valle (proyecto académico). Solo las fichas con estado 'aprobada' y visibilidad 'publica' se usan en el enlace público.",
+  "fichas": [
+    {
+      "id": "HV-01",
+      "titulo": "Qué es Harinera del Valle",
+      "tema": "empresa",
+      "texto": "Harinera del Valle S.A. (HV) es una empresa colombiana dedicada a la producción y comercialización de alimentos procesados; su sitio oficial la presenta como una de las compañías más importantes del país en ese sector. El sitio afirma que acompaña a las familias colombianas desde hace varias décadas, pero las cifras no coinciden entre secciones: la descripción del sitio dice 'más de 60 años', la tarjeta 'Nuestra Historia' dice 'más de 75 años' y el pie de página dice 'más de siete décadas'. El año exacto de fundación no aparece en texto en las páginas consultadas.",
+      "palabras": [
+        "empresa",
+        "que hace",
+        "dedica",
+        "quienes son",
+        "harinera",
+        "hv",
+        "historia",
+        "anos",
+        "fundacion",
+        "compania",
+        "actividad",
+        "sector"
+      ],
+      "fuente": {
+        "tipo": "web",
+        "nombre": "Sitio oficial hv.com.co, página de inicio",
+        "url": "https://www.hv.com.co/",
+        "seccion": "Inicio: descripción, 'Nuestra Historia' y pie de página",
+        "fecha": "Consultado el 27-nov-2026"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica"
+    },
+    {
+      "id": "HV-02",
+      "titulo": "Misión",
+      "tema": "mision",
+      "texto": "Misión registrada en la base del proyecto (V4): «Con productos y soluciones integrales alimentamos hogares, generando bienestar y valor». Esta frase se tomó de la sección Misión de la página 'Nosotros' durante el proyecto. El 27-nov-2026 esa página no mostró su contenido (página de verificación), por lo que la redacción está pendiente de revalidar contra el sitio vigente.",
+      "palabras": [
+        "mision",
+        "proposito",
+        "razon de ser"
+      ],
+      "fuente": {
+        "tipo": "web",
+        "nombre": "Sitio oficial hv.com.co, Nosotros",
+        "url": "https://www.hv.com.co/nosotros/",
+        "seccion": "Misión",
+        "fecha": "Registrada en V4; pendiente revalidar (no cargó el 27-nov-2026)"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica"
+    },
+    {
+      "id": "HV-03",
+      "titulo": "Visión",
+      "tema": "vision",
+      "texto": "Visión publicada en la página de inicio (encabezado 'Nuestra Visión'): «Ser una Organización de Clase Mundial». La página de Certificaciones repite la idea: la empresa se declara orientada a ser una Organización de Clase Mundial. La versión V4 del proyecto la había registrado como «Ser reconocidos como una Organización de Clase Mundial»; la redacción vigente en el sitio es la primera.",
+      "palabras": [
+        "vision",
+        "futuro",
+        "clase mundial",
+        "aspiracion"
+      ],
+      "fuente": {
+        "tipo": "web",
+        "nombre": "Sitio oficial hv.com.co, página de inicio",
+        "url": "https://www.hv.com.co/",
+        "seccion": "Nuestra Visión",
+        "fecha": "Consultado el 27-nov-2026"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica"
+    },
+    {
+      "id": "HV-04",
+      "titulo": "Plantas de producción",
+      "tema": "plantas",
+      "texto": "Plantas mencionadas en el sitio oficial: la página de inicio muestra Planta Cali, Planta Villa Rica y Planta Dagua. La página de Certificaciones menciona Planta Cali (harina precocida de maíz), Planta Dagua (harina de trigo, harina de trigo integral y sémola de trigo) y Planta Palmira (harina de trigo fortificada tradicional, harina de trigo integral y premezclas a base de trigo). Las dos páginas no coinciden del todo (Villa Rica aparece solo en inicio y Palmira solo en certificaciones), así que esto no debe tomarse como el listado total y vigente de plantas. El sitio no publica en texto las direcciones de las plantas.",
+      "palabras": [
+        "planta",
+        "plantas",
+        "fabrica",
+        "produccion",
+        "cali",
+        "villa rica",
+        "dagua",
+        "palmira",
+        "sedes",
+        "donde producen"
+      ],
+      "fuente": {
+        "tipo": "web",
+        "nombre": "Sitio oficial hv.com.co, inicio y Certificaciones",
+        "url": "https://www.hv.com.co/nosotros/certificaciones/",
+        "seccion": "Inicio (plantas) y Certificaciones FSSC 22000 por planta",
+        "fecha": "Consultado el 27-nov-2026"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica"
+    },
+    {
+      "id": "HV-05",
+      "titulo": "Marcas de consumo masivo",
+      "tema": "productos",
+      "texto": "Portafolio de consumo masivo publicado: Aceites: Canola Life, Bucatti, Premier, Oleocali, Riquísimo. Brownies: Mama-ía. Esparcibles y aceites sólidos: Canola Life, Premier, Practis, Natura, Lefrit, Frida. Galletas: Petitas. Harinas precocidas de maíz: Doñarepa. Harinas de trigo: Haz de Oros, La Americana, Aguileña. Mezclas listas: Haz de Oros (mezclas listas, mezcla para pan, mezclas para pizza y pandebono). Pastas: La Muñeca, Conzazoni, San Remo, Pugliese. Línea funcional: Dar Vida. Salsas para acompañar: Bucatti. Salsas, aderezos y syrup: Colman's (distribuidor autorizado) y Syrups. Tortillas y wraps: Haz de Oros. Vinagres: Colman's y Bucatti.",
+      "palabras": [
+        "productos",
+        "marcas",
+        "portafolio",
+        "vende",
+        "harina",
+        "pasta",
+        "aceite",
+        "haz de oros",
+        "la americana",
+        "donarepa",
+        "la muneca",
+        "conzazoni",
+        "san remo",
+        "pugliese",
+        "canola life",
+        "premier",
+        "bucatti",
+        "mama-ia",
+        "petitas",
+        "aguilena",
+        "colmans",
+        "dar vida",
+        "tortillas",
+        "galletas",
+        "brownies",
+        "margarina",
+        "vinagre",
+        "salsas"
+      ],
+      "fuente": {
+        "tipo": "web",
+        "nombre": "Sitio oficial hv.com.co, Nuestro portafolio",
+        "url": "https://www.hv.com.co/nuestro-portafolio/",
+        "seccion": "Consumo masivo",
+        "fecha": "Consultado el 27-nov-2026"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica"
+    },
+    {
+      "id": "HV-06",
+      "titulo": "Línea industrial",
+      "tema": "productos",
+      "texto": "Línea industrial publicada: Línea clásica Haz de Oros, Especialidades Haz de Oros, Premezclas industriales Haz de Oros y Margarinas industriales (Natura, Pa'l Día, La Americana).",
+      "palabras": [
+        "industrial",
+        "panaderias",
+        "premezclas",
+        "margarinas industriales",
+        "especialidades",
+        "linea clasica",
+        "pal dia"
+      ],
+      "fuente": {
+        "tipo": "web",
+        "nombre": "Sitio oficial hv.com.co, Nuestro portafolio",
+        "url": "https://www.hv.com.co/nuestro-portafolio/",
+        "seccion": "Línea industrial",
+        "fecha": "Consultado el 27-nov-2026"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica"
+    },
+    {
+      "id": "HV-07",
+      "titulo": "Datos de contacto",
+      "tema": "contacto",
+      "texto": "Dirección publicada en la página de contacto: Carrera 1 A # 47-20, Cali, Colombia. Línea gratuita nacional: 01 8000 514 020. Correo de servicio al cliente: servicioalcliente@hv.com.co. Esta es la dirección de contacto general; no equivale al listado de plantas de producción.",
+      "palabras": [
+        "contacto",
+        "direccion",
+        "telefono",
+        "correo",
+        "email",
+        "linea gratuita",
+        "ubicacion",
+        "donde queda",
+        "donde esta",
+        "servicio al cliente",
+        "llamar",
+        "escribir",
+        "sede principal"
+      ],
+      "fuente": {
+        "tipo": "web",
+        "nombre": "Sitio oficial hv.com.co, Contacto",
+        "url": "https://www.hv.com.co/contacto/",
+        "seccion": "Datos de contacto",
+        "fecha": "Consultado el 27-nov-2026"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica"
+    },
+    {
+      "id": "HV-08",
+      "titulo": "Peticiones, quejas y reclamos (PQRSF)",
+      "tema": "contacto",
+      "texto": "La página de contacto tiene un formulario PQRSF para enviar Peticiones, Quejas, Reclamos, Sugerencias y Felicitaciones. Pide nombre, correo, país, ciudad, dirección, teléfono, tipo de solicitud y comentario (imágenes opcionales), además de la autorización de tratamiento de datos. La misma página enlaza a 'Nuestras sedes', Proveedores y 'Trabaja con nosotros'.",
+      "palabras": [
+        "pqrs",
+        "pqrsf",
+        "queja",
+        "reclamo",
+        "peticion",
+        "sugerencia",
+        "felicitacion",
+        "formulario"
+      ],
+      "fuente": {
+        "tipo": "web",
+        "nombre": "Sitio oficial hv.com.co, Contacto",
+        "url": "https://www.hv.com.co/contacto/",
+        "seccion": "Formulario PQRSF",
+        "fecha": "Consultado el 27-nov-2026"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica"
+    },
+    {
+      "id": "HV-09",
+      "titulo": "Línea ética",
+      "tema": "contacto",
+      "texto": "La empresa publica una línea ética con el correo lineaetica@hv.com.co y un formulario en https://www.hv.com.co/linea-etica/. El sitio indica que es un canal confidencial.",
+      "palabras": [
+        "linea etica",
+        "etica",
+        "denuncia",
+        "confidencial",
+        "corrupcion"
+      ],
+      "fuente": {
+        "tipo": "web",
+        "nombre": "Sitio oficial hv.com.co, página de inicio",
+        "url": "https://www.hv.com.co/linea-etica/",
+        "seccion": "Línea ética",
+        "fecha": "Consultado el 27-nov-2026"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica"
+    },
+    {
+      "id": "HV-10",
+      "titulo": "Certificaciones",
+      "tema": "certificaciones",
+      "texto": "Certificaciones publicadas: Sistema de Gestión de Calidad ISO 9001:2015; certificación Kosher para los productos Doñarepa y Canola Life; la planta de producción de Cali fue evaluada y aprobada en BASC y C-TPAT; certificación FSSC 22000 para las plantas de Cali (harina precocida de maíz), Dagua (harinas de trigo y sémola) y Palmira (harina de trigo fortificada, integral y premezclas). Doñarepa fue certificada por ICONTEC en FSSC 22000.",
+      "palabras": [
+        "certificacion",
+        "certificaciones",
+        "iso",
+        "9001",
+        "kosher",
+        "basc",
+        "ctpat",
+        "fssc",
+        "22000",
+        "icontec",
+        "calidad",
+        "inocuidad"
+      ],
+      "fuente": {
+        "tipo": "web",
+        "nombre": "Sitio oficial hv.com.co, Certificaciones",
+        "url": "https://www.hv.com.co/nosotros/certificaciones/",
+        "seccion": "Certificaciones HV",
+        "fecha": "Consultado el 27-nov-2026"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica"
+    },
+    {
+      "id": "HV-11",
+      "titulo": "Montacargas en el seguimiento de horómetros",
+      "tema": "montacargas",
+      "texto": "El archivo de seguimiento de horómetros registra 5 equipos distintos: COMBUSTION 30, COMBUSTION 60 y COMBUSTION 596 (etiquetados como combustión) y ELECTRICA 1 B&R y ELECTRICA E&M (etiquetados como eléctricos). Son 3 de combustión y 2 eléctricos. Esto describe los equipos que aparecen en el seguimiento, no el inventario oficial total de montacargas de la empresa, que no está en las fuentes.",
+      "palabras": [
+        "montacargas",
+        "equipos",
+        "flota",
+        "cuantos",
+        "electricos",
+        "combustion",
+        "inventario",
+        "maquinas",
+        "cuales"
+      ],
+      "fuente": {
+        "tipo": "excel",
+        "nombre": "SEGUIMIENTO HOROMETROS MONTACARGAS.xlsx",
+        "hoja": "Consolidado",
+        "rango": "B3:B7",
+        "fecha": "Valores de la minuta del proyecto (27-nov-2026); pendiente verificar contra el Excel"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica"
+    },
+    {
+      "id": "HV-12",
+      "titulo": "Horas parciales por equipo",
+      "tema": "horometros",
+      "texto": "La hoja Consolidado suma 9 columnas semanales, de '8 - 15 Mayo' a '4 - 10 Julio' (los encabezados no indican año). Sumas parciales: COMBUSTION 30: 481,5 h; COMBUSTION 60: 482,4 h; COMBUSTION 596: 630,0 h; ELECTRICA 1 B&R: 217,0 h; ELECTRICA E&M: 116,0 h; total 1.926,9 h. Son sumas de horas semanales del periodo, no lecturas acumuladas del horómetro, y no indican desempeño.",
+      "palabras": [
+        "horas",
+        "horometro",
+        "horometros",
+        "uso",
+        "semana",
+        "consolidado",
+        "total",
+        "mas horas",
+        "suma",
+        "periodo",
+        "utilizacion"
+      ],
+      "fuente": {
+        "tipo": "excel",
+        "nombre": "SEGUIMIENTO HOROMETROS MONTACARGAS.xlsx",
+        "hoja": "Consolidado",
+        "rango": "C3:K7",
+        "fecha": "Valores de la minuta del proyecto (27-nov-2026); pendiente verificar contra el Excel"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica"
+    },
+    {
+      "id": "HV-13",
+      "titulo": "Registro de novedades y mantenimiento",
+      "tema": "mantenimiento",
+      "texto": "La hoja REGISTRO FALLAS tiene columnas de fecha de la novedad, hora, equipo, novedad, fecha del mantenimiento efectuado y hora (A1:F1). No todas las novedades son fallas: también hay trabajos, cambios, inspecciones y otras actividades. Por eso no se puede contar 'fallas reales' ni calcular tasa de fallas, disponibilidad, MTTR, MTBF o cumplimiento del preventivo sin antes depurar fechas, clasificar los eventos, conocer la duración de las paradas y tener la programación. Se han señalado fechas dudosas que deben revisarse.",
+      "palabras": [
+        "mantenimiento",
+        "fallas",
+        "falla",
+        "novedades",
+        "preventivo",
+        "correctivo",
+        "reparacion",
+        "disponibilidad",
+        "mttr",
+        "mtbf",
+        "averias",
+        "daños",
+        "paradas"
+      ],
+      "fuente": {
+        "tipo": "excel",
+        "nombre": "SEGUIMIENTO HOROMETROS MONTACARGAS.xlsx",
+        "hoja": "REGISTRO FALLAS",
+        "rango": "A:F",
+        "fecha": "Descripción de la minuta del proyecto (27-nov-2026); pendiente verificar contra el Excel"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica"
+    },
+    {
+      "id": "HV-14",
+      "titulo": "Indicadores propuestos (no oficiales)",
+      "tema": "indicadores",
+      "texto": "Propuestas académicas de indicadores, no aprobadas por la empresa y sin metas oficiales: horas de uso por equipo (suma de horas semanales por equipo, en horas, de la hoja Consolidado); variación semanal de horas; distribución de horas por tipo (combustión vs. eléctrico); porcentaje de registros completos en REGISTRO FALLAS; y mantenimientos documentados por equipo. Disponibilidad técnica, MTTR, MTBF, cumplimiento del mantenimiento, costos y ROI requieren datos que no están en las fuentes: tiempos de parada, horas programadas, cronograma, costos y presupuesto.",
+      "palabras": [
+        "indicador",
+        "indicadores",
+        "kpi",
+        "metas",
+        "propuesta",
+        "recomendacion",
+        "mejora",
+        "plan",
+        "roi",
+        "costos"
+      ],
+      "fuente": {
+        "tipo": "proyecto",
+        "nombre": "Minuta maestra del proyecto académico",
+        "seccion": "Indicadores y propuestas de gestión",
+        "fecha": "27-nov-2026"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica"
+    },
+    {
+      "id": "HV-20",
+      "titulo": "Manual de mantenimiento del proyecto: inspección de montacargas antes de cada turno",
+      "tema": "guia-montacargas",
+      "texto": "MANUAL DE MANTENIMIENTO DEL PROYECTO (buenas prácticas de la industria; se ajusta con el manual del fabricante de cada equipo). Buena práctica general: inspeccionar el montacargas antes de cada turno (la norma estadounidense OSHA 29 CFR 1910.178 exige revisarlo al menos una vez al día y, si opera las 24 horas, en cada turno). Con el equipo apagado: fugas en el piso; niveles de aceite de motor, refrigerante y combustible o gas (mangueras, válvula y fijación del cilindro) en equipos de combustión; batería, bornes, cables y nivel de carga en equipos eléctricos; aceite hidráulico; llantas (cortes, desgaste, objetos incrustados); horquillas (grietas, dobleces, desgaste del talón y seguros); cadenas de elevación (lubricación, eslabones dañados o estirados); mástil, protector superior y respaldo de carga; cinturón de seguridad; placa de capacidad legible. Con el equipo encendido: freno de servicio y de parqueo, dirección, bocina, luces, alarma de reversa, funciones hidráulicas (elevar, bajar, inclinar) sin ruidos ni tirones, e indicadores del tablero. Registrar la inspección en un formato con fecha, turno, equipo, lectura del horómetro y firma.",
+      "palabras": [
+        "inspeccion",
+        "inspeccionar",
+        "revisar",
+        "revision",
+        "pre operacional",
+        "preoperacional",
+        "antes del turno",
+        "diaria",
+        "checklist",
+        "lista de chequeo",
+        "que debo revisar",
+        "criterio de inspeccion",
+        "montacargas"
+      ],
+      "fuente": {
+        "tipo": "guia",
+        "nombre": "Manual de mantenimiento del proyecto",
+        "seccion": "Elaborado por el equipo del proyecto con buenas prácticas de la industria",
+        "fecha": "Versión 1, 27-nov-2026"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica",
+      "naturaleza": "generica"
+    },
+    {
+      "id": "HV-21",
+      "titulo": "Manual de mantenimiento del proyecto: mantenimiento preventivo de montacargas por horas",
+      "tema": "guia-montacargas",
+      "texto": "MANUAL DE MANTENIMIENTO DEL PROYECTO (buenas prácticas de la industria; se ajusta con el manual del fabricante de cada equipo). Los intervalos reales los fija el fabricante de cada modelo; los siguientes son referencias habituales en la industria para planear con el horómetro. Cada 250 horas aproximadamente: en combustión, cambio de aceite y filtro del motor; en todos, lubricación general, revisión de frenos, cadenas, horquillas, llantas y ajuste de tornillería. Cada 500 horas: filtros de aire y de combustible, revisión del sistema hidráulico (mangueras, cilindros, fugas), sistema de enfriamiento y escape. Cada 1.000 horas o una vez al año: cambio de aceite hidráulico y su filtro, aceite de transmisión y diferencial, inspección completa del mástil y las cadenas. En eléctricos: cargar la batería en ciclos completos según el fabricante, revisar nivel de agua y limpieza si es de plomo-ácido, y revisar contactores, cableado y motores. Llevar una hoja de vida por equipo con la fecha, la lectura del horómetro y el trabajo realizado.",
+      "palabras": [
+        "mantenimiento preventivo",
+        "cada cuanto",
+        "cada cuantas horas",
+        "frecuencia",
+        "intervalo",
+        "cambio de aceite",
+        "filtros",
+        "plan de mantenimiento",
+        "rutina",
+        "hoja de vida",
+        "programar mantenimiento",
+        "250",
+        "500",
+        "1000"
+      ],
+      "fuente": {
+        "tipo": "guia",
+        "nombre": "Manual de mantenimiento del proyecto",
+        "seccion": "Elaborado por el equipo del proyecto con buenas prácticas de la industria",
+        "fecha": "Versión 1, 27-nov-2026"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica",
+      "naturaleza": "generica"
+    },
+    {
+      "id": "HV-22",
+      "titulo": "Manual de mantenimiento del proyecto: cuándo sacar un montacargas de servicio",
+      "tema": "guia-montacargas",
+      "texto": "MANUAL DE MANTENIMIENTO DEL PROYECTO (buenas prácticas de la industria; se ajusta con el manual del fabricante de cada equipo). Criterio general: si la inspección encuentra una falla que afecta la seguridad, el equipo no se opera. Se etiqueta como 'fuera de servicio', se retira la llave y se reporta al responsable de mantenimiento hasta su reparación. Ejemplos: frenos o dirección que no responden bien, fugas de combustible, gas o aceite hidráulico, horquillas con grietas o dobladas, cadenas dañadas, llantas muy desgastadas o cortadas, bocina, luces o alarma de reversa que no funcionan, cinturón dañado, o batería con cables expuestos. Cada salida de servicio y cada reparación deberían registrarse con fecha y hora de inicio y fin, porque esos datos son los que luego permiten calcular disponibilidad y tiempos de reparación.",
+      "palabras": [
+        "fuera de servicio",
+        "no operar",
+        "retirar",
+        "bloquear",
+        "seguridad",
+        "falla",
+        "peligro",
+        "bloqueo",
+        "etiquetar",
+        "cuando parar",
+        "dano"
+      ],
+      "fuente": {
+        "tipo": "guia",
+        "nombre": "Manual de mantenimiento del proyecto",
+        "seccion": "Elaborado por el equipo del proyecto con buenas prácticas de la industria",
+        "fecha": "Versión 1, 27-nov-2026"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica",
+      "naturaleza": "generica"
+    },
+    {
+      "id": "HV-23",
+      "titulo": "Manual de mantenimiento del proyecto: inspección y mantenimiento de la báscula",
+      "tema": "guia-bascula",
+      "texto": "MANUAL DE MANTENIMIENTO DEL PROYECTO (buenas prácticas de la industria; se ajusta con el manual del fabricante de cada equipo). Diario, antes de pesar: verificar que el indicador marque cero sin carga y que no muestre mensajes de error; limpiar la plataforma y retirar piedras, barro o material atrapado en los bordes o debajo, porque hacen que la plataforma roce y altere el peso; revisar visualmente topes, rampas y bordes. Semanal: prueba rápida con un peso conocido para detectar desviaciones; revisar cables de las celdas de carga y del indicador (cortes, humedad, conectores flojos). Mensual: revisar la caja de conexiones (humedad, corrosión), el drenaje del foso si la báscula es de foso, y el estado de la estructura y el piso alrededor. Periódicamente (habitualmente una vez al año o según la regulación metrológica y el uso): calibración con pesas patrón por un laboratorio acreditado y verificación legal. Criterio para no usarla: cero inestable, error que no se corrige al limpiar, cables dañados o resultado fuera de la tolerancia en la prueba con peso conocido; se reporta y se usa otra báscula. El monitoreo IoT propuesto no reemplaza la calibración.",
+      "palabras": [
+        "bascula",
+        "balanza",
+        "pesaje",
+        "pesar",
+        "fairbanks",
+        "cero",
+        "calibracion",
+        "calibrar",
+        "celdas de carga",
+        "indicador",
+        "pesas patron",
+        "plataforma",
+        "foso",
+        "inspeccion de la bascula",
+        "mantenimiento de la bascula",
+        "cada cuanto"
+      ],
+      "fuente": {
+        "tipo": "guia",
+        "nombre": "Manual de mantenimiento del proyecto",
+        "seccion": "Elaborado por el equipo del proyecto con buenas prácticas de la industria",
+        "fecha": "Versión 1, 27-nov-2026"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica",
+      "naturaleza": "generica"
+    },
+    {
+      "id": "HV-24",
+      "titulo": "Manual de mantenimiento del proyecto: inspección y mantenimiento de la puerta vehicular corrediza",
+      "tema": "guia-puerta",
+      "texto": "MANUAL DE MANTENIMIENTO DEL PROYECTO (buenas prácticas de la industria; se ajusta con el manual del fabricante de cada equipo). Diario o semanal: probar las fotoceldas (interrumpir el haz mientras la puerta cierra: debe detenerse o devolverse) y el borde de seguridad si existe; mantener el riel inferior limpio de piedras, tierra y basura; observar ruidos anormales, golpes, vibración o que la puerta tarde más de lo normal en abrir o cerrar. Mensual: revisar ruedas y rodamientos, guías superiores, cremallera y piñón (desgaste, alineación y holgura), topes y finales de carrera (la puerta debe parar en su punto sin golpear), fijación del motor y la tornillería. Cada tres a seis meses: revisión eléctrica del tablero y conexiones, puesta a tierra, batería de respaldo si tiene, desbloqueo manual, y lubricación de las partes que indique el fabricante. Una vez al año: revisión completa por un técnico especializado. Criterio para sacarla de servicio: las fotoceldas o el borde de seguridad no detienen la puerta, la puerta se descarrila o queda floja, el motor se recalienta o hay cables expuestos. Se deja en modo manual o bloqueada y se reporta. Un aumento de la corriente del motor suele indicar fricción en rieles o ruedas, que es lo que el proyecto propone monitorear.",
+      "palabras": [
+        "puerta",
+        "corrediza",
+        "porton",
+        "motor",
+        "motor de la puerta",
+        "fotocelda",
+        "fotoceldas",
+        "riel",
+        "rieles",
+        "cremallera",
+        "pinon",
+        "ruedas",
+        "finales de carrera",
+        "desbloqueo",
+        "manual",
+        "mantenimiento de la puerta",
+        "inspeccion de la puerta",
+        "cada cuanto"
+      ],
+      "fuente": {
+        "tipo": "guia",
+        "nombre": "Manual de mantenimiento del proyecto",
+        "seccion": "Elaborado por el equipo del proyecto con buenas prácticas de la industria",
+        "fecha": "Versión 1, 27-nov-2026"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica",
+      "naturaleza": "generica"
+    },
+    {
+      "id": "HV-25",
+      "titulo": "Glosario del proyecto",
+      "tema": "glosario",
+      "texto": "Definiciones generales para entender el proyecto (no son datos de la empresa). IoT (Internet de las cosas): sensores y equipos conectados a una red que envían datos automáticamente, por ejemplo la temperatura o la vibración de una máquina. Mantenimiento correctivo: reparar un equipo después de que falla. Mantenimiento preventivo: revisar y cambiar piezas según un calendario o según las horas de uso, antes de que fallen. Mantenimiento predictivo: decidir cuándo intervenir según la condición real del equipo, medida con sensores, para anticiparse a la falla. Horómetro: contador de las horas que ha funcionado un equipo; sirve para programar mantenimientos. Novedad: cualquier evento anotado en el registro de mantenimiento: puede ser una falla, un cambio, una inspección o un trabajo programado. Disponibilidad: porcentaje del tiempo requerido en que un equipo estuvo listo para trabajar. MTBF: tiempo medio entre fallas: horas de operación divididas entre el número de fallas confirmadas. Más alto es mejor. MTTR: tiempo medio de reparación: horas de reparación divididas entre el número de reparaciones. Más bajo es mejor. Acelerómetro: sensor que mide vibraciones; un cambio en la vibración puede indicar desgaste o desalineación. Sensor térmico: sensor que mide temperatura; un calentamiento anormal puede anunciar una falla. Gateway IoT: equipo que recoge los datos de los sensores en planta y los envía a la nube; puede guardarlos si se cae la red. ThingsBoard: plataforma de software para recibir datos de sensores IoT, guardarlos y crear reglas de alerta. Power BI: herramienta de Microsoft para hacer tableros e informes con indicadores. Power Automate: herramienta de Microsoft para automatizar avisos, por ejemplo enviar una alerta por Teams o correo. Isolation Forest: algoritmo de aprendizaje automático que detecta datos raros o anómalos comparándolos con el comportamiento normal. Línea base: la medición de cómo está la situación antes de implementar una mejora, para poder comparar después. KPI: indicador clave de desempeño: una cifra con fórmula, fuente y meta para seguir un objetivo. Fotocelda: sensor de luz que detecta si algo o alguien se atraviesa en el paso de la puerta y la detiene para evitar accidentes. Celda de carga: sensor de la báscula que convierte el peso en una señal eléctrica. Calibración: comparar un instrumento, como una báscula, con patrones de referencia para confirmar o ajustar su exactitud. Montacargas: vehículo industrial con horquillas para levantar y mover cargas; puede ser de combustión (gas o diésel) o eléctrico. Báscula Fairbanks: báscula de la marca Fairbanks; en el proyecto es uno de los tres activos críticos.",
+      "palabras": [
+        "iot",
+        "mantenimiento correctivo",
+        "mantenimiento preventivo",
+        "mantenimiento predictivo",
+        "horómetro",
+        "novedad",
+        "disponibilidad",
+        "mtbf",
+        "mttr",
+        "acelerómetro",
+        "sensor térmico",
+        "gateway iot",
+        "thingsboard",
+        "power bi",
+        "power automate",
+        "isolation forest",
+        "línea base",
+        "kpi",
+        "fotocelda",
+        "celda de carga",
+        "calibración",
+        "montacargas",
+        "báscula fairbanks",
+        "que es",
+        "que significa",
+        "definicion",
+        "significa"
+      ],
+      "fuente": {
+        "tipo": "glosario",
+        "nombre": "Glosario del proyecto",
+        "seccion": "Elaborado por el equipo del proyecto con buenas prácticas de la industria",
+        "fecha": "Versión 1, 27-nov-2026"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica",
+      "naturaleza": "generica",
+      "glosario": [
+        {
+          "termino": "IoT (Internet de las cosas)",
+          "definicion": "sensores y equipos conectados a una red que envían datos automáticamente, por ejemplo la temperatura o la vibración de una máquina."
+        },
+        {
+          "termino": "Mantenimiento correctivo",
+          "definicion": "reparar un equipo después de que falla."
+        },
+        {
+          "termino": "Mantenimiento preventivo",
+          "definicion": "revisar y cambiar piezas según un calendario o según las horas de uso, antes de que fallen."
+        },
+        {
+          "termino": "Mantenimiento predictivo",
+          "definicion": "decidir cuándo intervenir según la condición real del equipo, medida con sensores, para anticiparse a la falla."
+        },
+        {
+          "termino": "Horómetro",
+          "definicion": "contador de las horas que ha funcionado un equipo; sirve para programar mantenimientos."
+        },
+        {
+          "termino": "Novedad",
+          "definicion": "cualquier evento anotado en el registro de mantenimiento: puede ser una falla, un cambio, una inspección o un trabajo programado."
+        },
+        {
+          "termino": "Disponibilidad",
+          "definicion": "porcentaje del tiempo requerido en que un equipo estuvo listo para trabajar."
+        },
+        {
+          "termino": "MTBF",
+          "definicion": "tiempo medio entre fallas: horas de operación divididas entre el número de fallas confirmadas. Más alto es mejor."
+        },
+        {
+          "termino": "MTTR",
+          "definicion": "tiempo medio de reparación: horas de reparación divididas entre el número de reparaciones. Más bajo es mejor."
+        },
+        {
+          "termino": "Acelerómetro",
+          "definicion": "sensor que mide vibraciones; un cambio en la vibración puede indicar desgaste o desalineación."
+        },
+        {
+          "termino": "Sensor térmico",
+          "definicion": "sensor que mide temperatura; un calentamiento anormal puede anunciar una falla."
+        },
+        {
+          "termino": "Gateway IoT",
+          "definicion": "equipo que recoge los datos de los sensores en planta y los envía a la nube; puede guardarlos si se cae la red."
+        },
+        {
+          "termino": "ThingsBoard",
+          "definicion": "plataforma de software para recibir datos de sensores IoT, guardarlos y crear reglas de alerta."
+        },
+        {
+          "termino": "Power BI",
+          "definicion": "herramienta de Microsoft para hacer tableros e informes con indicadores."
+        },
+        {
+          "termino": "Power Automate",
+          "definicion": "herramienta de Microsoft para automatizar avisos, por ejemplo enviar una alerta por Teams o correo."
+        },
+        {
+          "termino": "Isolation Forest",
+          "definicion": "algoritmo de aprendizaje automático que detecta datos raros o anómalos comparándolos con el comportamiento normal."
+        },
+        {
+          "termino": "Línea base",
+          "definicion": "la medición de cómo está la situación antes de implementar una mejora, para poder comparar después."
+        },
+        {
+          "termino": "KPI",
+          "definicion": "indicador clave de desempeño: una cifra con fórmula, fuente y meta para seguir un objetivo."
+        },
+        {
+          "termino": "Fotocelda",
+          "definicion": "sensor de luz que detecta si algo o alguien se atraviesa en el paso de la puerta y la detiene para evitar accidentes."
+        },
+        {
+          "termino": "Celda de carga",
+          "definicion": "sensor de la báscula que convierte el peso en una señal eléctrica."
+        },
+        {
+          "termino": "Calibración",
+          "definicion": "comparar un instrumento, como una báscula, con patrones de referencia para confirmar o ajustar su exactitud."
+        },
+        {
+          "termino": "Montacargas",
+          "definicion": "vehículo industrial con horquillas para levantar y mover cargas; puede ser de combustión (gas o diésel) o eléctrico."
+        },
+        {
+          "termino": "Báscula Fairbanks",
+          "definicion": "báscula de la marca Fairbanks; en el proyecto es uno de los tres activos críticos."
+        }
+      ]
+    },
+    {
+      "id": "HV-30",
+      "titulo": "Proyecto: de reaccionar a anticipar (mantenimiento predictivo con IoT)",
+      "tema": "proyecto",
+      "texto": "PROPUESTA DEL PROYECTO ACADÉMICO, NO APROBADA POR LA EMPRESA. El proyecto se titula 'De reaccionar a anticipar: mantenimiento predictivo con IoT'. Propone usar sensores, analítica y automatización para transformar registros y señales de condición en decisiones de mantenimiento. Es una propuesta conceptual para Harinera del Valle, sede Bogotá, aplicada a tres activos: montacargas, báscula y puerta vehicular. No es un despliegue aprobado. El plan busca pasar de una operación reactiva a una gestión de mantenimiento medible en tres pasos: ORGANIZAR (inventario confiable y registros de novedades, horómetros y órdenes de trabajo por equipo), ANTICIPAR (un montacargas piloto con medición de condición y alertas con responsable) y DEMOSTRAR (evaluar disponibilidad, confiabilidad, costos y efectividad de las alertas antes de ampliar). La decisión que se pide a gerencia es autorizar el diagnóstico técnico y definir responsables; la compra de sensores queda condicionada a factibilidad y cotizaciones.",
+      "palabras": [
+        "proyecto",
+        "propuesta",
+        "objetivo",
+        "de que se trata",
+        "iot",
+        "predictivo",
+        "mantenimiento predictivo",
+        "sensores",
+        "bogota",
+        "sede",
+        "solucion",
+        "soluciones",
+        "que proponen",
+        "que hicieron",
+        "organizar",
+        "anticipar",
+        "demostrar"
+      ],
+      "fuente": {
+        "tipo": "presentacion",
+        "nombre": "HV_Plan_Gerencial_Mantenimiento_IoT_Diseno_Original.pptx",
+        "seccion": "Diapositiva 1 y 3: Portada y Plan gerencial: qué buscamos transformar",
+        "fecha": "Presentación a gerencia del proyecto (recibida el 27-nov-2026)"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica",
+      "naturaleza": "propuesta"
+    },
+    {
+      "id": "HV-31",
+      "titulo": "Problema, propuesta y beneficios esperados",
+      "tema": "proyecto",
+      "texto": "PROPUESTA DEL PROYECTO ACADÉMICO, NO APROBADA POR LA EMPRESA. Problema identificado: predominio de mantenimiento correctivo, información técnica dispersa e indisponibilidad imprevista de equipos de apoyo crítico. Propuesta: capturar variables con sensores IoT, analizar patrones en la nube y generar alertas automáticas. Resultado esperado: más disponibilidad operativa, anticipación a fallas mayores y decisiones basadas en datos. Son beneficios esperados del proyecto; todavía no hay resultados operativos demostrados.",
+      "palabras": [
+        "problema",
+        "problematica",
+        "beneficio",
+        "beneficios",
+        "por que",
+        "resultado esperado",
+        "correctivo",
+        "ventajas",
+        "para que sirve"
+      ],
+      "fuente": {
+        "tipo": "presentacion",
+        "nombre": "HV_Plan_Gerencial_Mantenimiento_IoT_Diseno_Original.pptx",
+        "seccion": "Diapositiva 2: La transformación digital del mantenimiento",
+        "fecha": "Presentación a gerencia del proyecto (recibida el 27-nov-2026)"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica",
+      "naturaleza": "propuesta"
+    },
+    {
+      "id": "HV-32",
+      "titulo": "Alcance del piloto: tres activos críticos",
+      "tema": "proyecto",
+      "texto": "PROPUESTA DEL PROYECTO ACADÉMICO, NO APROBADA POR LA EMPRESA. Tres activos en el alcance conceptual. 1) Montacargas de combustión: estrategia de detección predictiva de anomalías; variables: temperatura, vibración, horas de uso y presión de aceite; depende de la marca, el motor y una instalación autorizada. 2) Báscula Fairbanks: monitoreo continuo de la condición metrológica; variables: estado de comunicación del indicador digital y estabilidad del cero; depende del modelo del indicador y sus interfaces (RS-232/Ethernet). 3) Puerta vehicular corrediza: monitoreo operativo y desgaste preventivo; variables: corriente eléctrica del motor, vibración de rieles, tiempo de ciclo y contador de aperturas; depende del controlador del motor, su posición y las barreras de seguridad. La primera instrumentación se propone en un solo montacargas; báscula y puerta requieren compatibilidad y autorización técnica.",
+      "palabras": [
+        "piloto",
+        "activos",
+        "alcance",
+        "tres",
+        "bascula",
+        "fairbanks",
+        "puerta",
+        "corrediza",
+        "vehicular",
+        "variables",
+        "que miden",
+        "que van a medir",
+        "temperatura",
+        "vibracion",
+        "presion de aceite",
+        "corriente",
+        "aperturas",
+        "ciclos"
+      ],
+      "fuente": {
+        "tipo": "presentacion",
+        "nombre": "HV_Plan_Gerencial_Mantenimiento_IoT_Diseno_Original.pptx",
+        "seccion": "Diapositiva 6: Alcance del piloto: selección de activos críticos",
+        "fecha": "Presentación a gerencia del proyecto (recibida el 27-nov-2026)"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica",
+      "naturaleza": "propuesta"
+    },
+    {
+      "id": "HV-33",
+      "titulo": "Montacargas: instrumentación y cifras preliminares",
+      "tema": "proyecto",
+      "texto": "PROPUESTA DEL PROYECTO ACADÉMICO, NO APROBADA POR LA EMPRESA. Para el montacargas de combustión se propone: sensor térmico industrial (temperatura externa), acelerómetro industrial (vibración) y horómetro o lector de pulsos (intensidad de uso). Regla de oro: diseño 100% no invasivo para preservar garantías y seguridad. El proyecto se haría sobre una unidad piloto. Línea base preliminar ('el dolor'): 7 a 10 fallas operativas al mes, 6 horas de indisponibilidad media por evento y hasta 60 horas-equipo al mes de indisponibilidad (rango 42 a 60). Estas cifras vienen de referencias preliminares; no son una medición del equipo piloto y las horas-equipo no son paro total de la operación.",
+      "palabras": [
+        "instrumentacion",
+        "sensor termico",
+        "acelerometro",
+        "linea base",
+        "dolor",
+        "fallas al mes",
+        "indisponibilidad",
+        "no invasivo",
+        "garantia",
+        "cifras",
+        "7 a 10",
+        "60 horas",
+        "6 horas"
+      ],
+      "fuente": {
+        "tipo": "presentacion",
+        "nombre": "HV_Plan_Gerencial_Mantenimiento_IoT_Diseno_Original.pptx",
+        "seccion": "Diapositiva 7: Instrumentación IoT: montacargas de combustión",
+        "fecha": "Presentación a gerencia del proyecto (recibida el 27-nov-2026)"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica",
+      "naturaleza": "propuesta"
+    },
+    {
+      "id": "HV-34",
+      "titulo": "Báscula Fairbanks y puerta vehicular: monitoreo propuesto",
+      "tema": "proyecto",
+      "texto": "PROPUESTA DEL PROYECTO ACADÉMICO, NO APROBADA POR LA EMPRESA. Báscula Fairbanks: integración no invasiva (solo lectura de datos) para detectar pérdida de comunicación o inestabilidad metrológica (cero inestable). Advertencia: la analítica IoT no sustituye la calibración física ni las certificaciones legales. Puerta vehicular: detectar aumento de corriente del motor (fricción en rieles) y contar ciclos para estimar el fin de vida útil. Advertencia: las fotoceldas y sensores antiaplastamiento permanecen 100% originales e inalterados. La integración de ambos depende de interfaces, calibración, protecciones y pruebas seguras; no se alteran funciones de seguridad.",
+      "palabras": [
+        "bascula",
+        "fairbanks",
+        "cero",
+        "calibracion",
+        "metrologia",
+        "pesaje",
+        "puerta",
+        "fotoceldas",
+        "antiaplastamiento",
+        "rieles",
+        "motor de la puerta",
+        "corriente",
+        "seguridad"
+      ],
+      "fuente": {
+        "tipo": "presentacion",
+        "nombre": "HV_Plan_Gerencial_Mantenimiento_IoT_Diseno_Original.pptx",
+        "seccion": "Diapositiva 9: Instrumentación IoT: infraestructura de soporte",
+        "fecha": "Presentación a gerencia del proyecto (recibida el 27-nov-2026)"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica",
+      "naturaleza": "propuesta"
+    },
+    {
+      "id": "HV-35",
+      "titulo": "Novedades de mantenimiento registradas en 2026",
+      "tema": "proyecto",
+      "texto": "Conteo presentado a gerencia a partir de la hoja REGISTRO FALLAS (registros con fecha, equipo y novedad completos). Novedades por mes en 2026: enero 8, febrero 16, marzo 14, abril 17, mayo 7, junio 15, julio 14, agosto 10, septiembre 20, octubre 7; total 128 de enero a octubre. Del 1 al 20 de noviembre de 2026: 7 registros. Pendiente de validar: 17 fechas posteriores al corte, duplicados, cierres de órdenes y horas reales de parada. Las novedades no equivalen a fallas verificadas, por lo que aún no permiten calcular MTBF ni tasa de fallas.",
+      "palabras": [
+        "novedades",
+        "registros",
+        "por mes",
+        "mes",
+        "enero",
+        "febrero",
+        "marzo",
+        "abril",
+        "mayo",
+        "junio",
+        "julio",
+        "agosto",
+        "septiembre",
+        "octubre",
+        "noviembre",
+        "128",
+        "cuantas novedades",
+        "mes con mas",
+        "historial"
+      ],
+      "fuente": {
+        "tipo": "presentacion",
+        "nombre": "HV_Plan_Gerencial_Mantenimiento_IoT_Diseno_Original.pptx",
+        "seccion": "Diapositiva 8: Evidencia operativa disponible",
+        "fecha": "Presentación a gerencia del proyecto (recibida el 27-nov-2026)"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica",
+      "naturaleza": "propuesta"
+    },
+    {
+      "id": "HV-36",
+      "titulo": "Arquitectura IoT propuesta",
+      "tema": "proyecto",
+      "texto": "PROPUESTA DEL PROYECTO ACADÉMICO, NO APROBADA POR LA EMPRESA. Flujo del mantenimiento inteligente: activo (qué mantenemos disponible), variable (qué medimos), sensor IoT (cómo capturamos el dato), análisis (qué patrón o anomalía aparece), alerta (quién debe conocerla), decisión (qué acción técnica corresponde) y beneficio (qué mejora demostramos). Arquitectura en tres capas: Edge/planta con Gateway IoT (buffer de datos); nube con ThingsBoard Cloud (telemetría y reglas) y PostgreSQL (históricos); capa de negocio con Power BI (tableros e indicadores) y Power Automate (distribución de alertas). Continuidad: Wi-Fi corporativo en zonas autorizadas con respaldo por red móvil 4G/5G, gateway que guarda la telemetría ante caídas de red, cifrado, segmentación de red y validación de TI. Nada de esto está contratado ni instalado.",
+      "palabras": [
+        "arquitectura",
+        "thingsboard",
+        "power bi",
+        "power automate",
+        "postgresql",
+        "gateway",
+        "nube",
+        "cloud",
+        "edge",
+        "wifi",
+        "4g",
+        "5g",
+        "red",
+        "ciberseguridad",
+        "cifrado",
+        "plataforma",
+        "tecnologia",
+        "como funciona",
+        "flujo"
+      ],
+      "fuente": {
+        "tipo": "presentacion",
+        "nombre": "HV_Plan_Gerencial_Mantenimiento_IoT_Diseno_Original.pptx",
+        "seccion": "Diapositiva 4, 5 y 12: Flujo, arquitectura y continuidad",
+        "fecha": "Presentación a gerencia del proyecto (recibida el 27-nov-2026)"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica",
+      "naturaleza": "propuesta"
+    },
+    {
+      "id": "HV-37",
+      "titulo": "Analítica por etapas y flujo de alertas",
+      "tema": "proyecto",
+      "texto": "PROPUESTA DEL PROYECTO ACADÉMICO, NO APROBADA POR LA EMPRESA. Analítica en etapas: Etapa A (día 1) umbrales técnicos fijos que detectan fallas evidentes; Etapa B (mes 2) detección de anomalías con el algoritmo Isolation Forest, que cruza variables y aprende el patrón normal; Etapa C (futuro) modelos supervisados para predecir el tiempo restante para falla, que requieren mucho histórico de eventos. Isolation Forest es una tecnología propuesta, no implementada. Flujo de la alerta a la acción: ThingsBoard detecta la anomalía, Power Automate notifica, el responsable de HV recibe el aviso por Teams o correo, evalúa la gravedad y asigna la orden, el proveedor interviene y registra cierre, repuestos y costos. Tiempos de respuesta ilustrativos (no son compromisos): advertencia, 1 día hábil; preventiva, 4 horas hábiles; crítica, atención inmediata.",
+      "palabras": [
+        "isolation forest",
+        "algoritmo",
+        "inteligencia artificial",
+        "machine learning",
+        "anomalias",
+        "umbrales",
+        "alerta",
+        "alertas",
+        "teams",
+        "correo",
+        "sla",
+        "tiempo de respuesta",
+        "workflow",
+        "quien atiende",
+        "gravedad"
+      ],
+      "fuente": {
+        "tipo": "presentacion",
+        "nombre": "HV_Plan_Gerencial_Mantenimiento_IoT_Diseno_Original.pptx",
+        "seccion": "Diapositiva 10 y 11: Evolución analítica y workflow operativo",
+        "fecha": "Presentación a gerencia del proyecto (recibida el 27-nov-2026)"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica",
+      "naturaleza": "propuesta"
+    },
+    {
+      "id": "HV-38",
+      "titulo": "Cronograma y plan de acción por fases",
+      "tema": "proyecto",
+      "texto": "PROPUESTA DEL PROYECTO ACADÉMICO, NO APROBADA POR LA EMPRESA. Cronograma tentativo de 16 semanas: mes 1 preparación (inventario técnico, pruebas de cobertura Wi-Fi y cotizaciones); mes 2 adquisición e instrumentación del montacargas piloto; mes 3 conexión de báscula y puerta, reglas IoT y Power BI; mes 4 validación, entrenamiento del modelo y capacitación; luego se sugiere una ventana de observación de 3 meses. Plan de acción en cuatro fases con hito de decisión: Fase 1 Diagnosticar (línea base y calidad de datos; Mantenimiento y Operaciones), Fase 2 Validar (factibilidad y presupuesto; TI, Proveedor y Compras), Fase 3 Pilotear (telemetría y órdenes trazables en un montacargas; Mantenimiento y TI), Fase 4 Evaluar (decisión de continuar o ampliar; Gerencia y Operaciones). Fechas, compras, alcance y metas quedan pendientes de validación.",
+      "palabras": [
+        "cronograma",
+        "semanas",
+        "16 semanas",
+        "fases",
+        "fase",
+        "plan de accion",
+        "cuanto tiempo",
+        "cuando",
+        "etapas",
+        "diagnosticar",
+        "validar",
+        "pilotear",
+        "evaluar",
+        "hitos"
+      ],
+      "fuente": {
+        "tipo": "presentacion",
+        "nombre": "HV_Plan_Gerencial_Mantenimiento_IoT_Diseno_Original.pptx",
+        "seccion": "Diapositiva 14 y 15: Cronograma y hoja de ruta",
+        "fecha": "Presentación a gerencia del proyecto (recibida el 27-nov-2026)"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica",
+      "naturaleza": "propuesta"
+    },
+    {
+      "id": "HV-39",
+      "titulo": "Estrategia gerencial en cuatro frentes",
+      "tema": "proyecto",
+      "texto": "PROPUESTA DEL PROYECTO ACADÉMICO, NO APROBADA POR LA EMPRESA. Cuatro frentes con entregable y responsable sugerido: 1) Datos y activos: consolidar inventario, códigos, horómetros, novedades y órdenes; entregable maestro de activos; Mantenimiento y Operaciones. 2) Confiabilidad: clasificar fallas, formalizar preventivos y controlar horas fuera de servicio; entregable línea base de KPI; Mantenimiento y Proveedor. 3) Piloto IoT: validar instalación no invasiva, red, plataforma y flujo de alertas; entregable piloto monitoreado; TI y Mantenimiento. 4) Dirección: revisar indicadores, riesgos, costos y decisión de ampliación; entregable comité de seguimiento; Gerencia y líder de proyecto. Prioridad inicial: asegurar la calidad de los registros antes de medir retorno de inversión o comprar sensores.",
+      "palabras": [
+        "estrategia",
+        "frentes",
+        "responsables",
+        "responsable",
+        "quien",
+        "entregables",
+        "maestro de activos",
+        "comite",
+        "gerencia",
+        "plan gerencial"
+      ],
+      "fuente": {
+        "tipo": "presentacion",
+        "nombre": "HV_Plan_Gerencial_Mantenimiento_IoT_Diseno_Original.pptx",
+        "seccion": "Diapositiva 13: Estrategia gerencial",
+        "fecha": "Presentación a gerencia del proyecto (recibida el 27-nov-2026)"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica",
+      "naturaleza": "propuesta"
+    },
+    {
+      "id": "HV-40",
+      "titulo": "Cuadro de mando: indicadores propuestos",
+      "tema": "indicadores",
+      "texto": "PROPUESTA DEL PROYECTO ACADÉMICO, NO APROBADA POR LA EMPRESA. Indicadores propuestos, sin metas aprobadas (meta: por validar con gerencia después de la línea base). Disponibilidad (%) = (horas requeridas − horas indisponibles) / horas requeridas × 100; fuente programación y órdenes; mensual; Mantenimiento y Operaciones. MTBF (h) = horas de operación / fallas confirmadas; horómetros y fallas; mensual. MTTR (h) = horas de reparación / correctivos cerrados; órdenes de trabajo; mensual. Cumplimiento de preventivos (%) = preventivos realizados / programados × 100. Alertas confirmadas (%) = alertas útiles / alertas revisadas × 100; durante el piloto. Costo por equipo (COP) = repuestos + mano de obra + servicios; facturas y órdenes. Indicador financiero: horas de indisponibilidad evitadas × costo operativo por hora. El retorno no se puede estimar sin horas de indisponibilidad, costos reales y evaluación de las alertas.",
+      "palabras": [
+        "kpi",
+        "kpis",
+        "indicadores",
+        "disponibilidad",
+        "mtbf",
+        "mttr",
+        "cumplimiento",
+        "alertas confirmadas",
+        "costo por equipo",
+        "formula",
+        "roi",
+        "retorno",
+        "ahorro",
+        "cuadro de mando",
+        "metas",
+        "financieros"
+      ],
+      "fuente": {
+        "tipo": "presentacion",
+        "nombre": "HV_Plan_Gerencial_Mantenimiento_IoT_Diseno_Original.pptx",
+        "seccion": "Diapositiva 16 y 17: Indicadores y cuadro de mando",
+        "fecha": "Presentación a gerencia del proyecto (recibida el 27-nov-2026)"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica",
+      "naturaleza": "propuesta"
+    },
+    {
+      "id": "HV-41",
+      "titulo": "Gobierno de datos y contratación",
+      "tema": "proyecto",
+      "texto": "PROPUESTA DEL PROYECTO ACADÉMICO, NO APROBADA POR LA EMPRESA. Contratación modular en tres piezas: adquisición física (sensores abiertos), infraestructura (gateway y datos separados) y plataforma (ThingsBoard y Power BI). Reglas de gobierno propuestas: propiedad total de la telemetría, los históricos y las configuraciones por parte de Harinera del Valle, y portabilidad para exportar históricos y migrar de plataforma. Son cláusulas por negociar y revisar jurídicamente, no condiciones garantizadas.",
+      "palabras": [
+        "gobierno",
+        "datos",
+        "propiedad",
+        "portabilidad",
+        "contrato",
+        "contratacion",
+        "proveedor",
+        "licencias",
+        "duenos de los datos"
+      ],
+      "fuente": {
+        "tipo": "presentacion",
+        "nombre": "HV_Plan_Gerencial_Mantenimiento_IoT_Diseno_Original.pptx",
+        "seccion": "Diapositiva 18: Gestión de la solución y gobierno corporativo",
+        "fecha": "Presentación a gerencia del proyecto (recibida el 27-nov-2026)"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica",
+      "naturaleza": "propuesta"
+    },
+    {
+      "id": "HV-42",
+      "titulo": "Decisiones solicitadas a gerencia y riesgos",
+      "tema": "proyecto",
+      "texto": "PROPUESTA DEL PROYECTO ACADÉMICO, NO APROBADA POR LA EMPRESA. Acuerdos propuestos: 1) designar patrocinador y responsables internos (Gerencia, Operaciones, Mantenimiento y TI); 2) autorizar el diagnóstico y la depuración de inventario, órdenes técnicas y programación por equipo; 3) autorizar el estudio técnico y las cotizaciones de sensores, conectividad, licencias e integración. Validaciones antes de comprar: datos (horómetros, fallas, paradas y costos confiables), seguridad (compatibilidad autorizada sin alterar protecciones), TI y conectividad (cobertura, acceso, licencias y ciberseguridad) y negocio (cotizaciones, criterios de éxito y retorno verificable). No se pide aprobar una compra ni se promete ahorro.",
+      "palabras": [
+        "decision",
+        "decisiones",
+        "riesgos",
+        "que se pide",
+        "aprobacion",
+        "acuerdos",
+        "validaciones",
+        "antes de comprar",
+        "inversion",
+        "costo del proyecto",
+        "cuanto cuesta",
+        "presupuesto"
+      ],
+      "fuente": {
+        "tipo": "presentacion",
+        "nombre": "HV_Plan_Gerencial_Mantenimiento_IoT_Diseno_Original.pptx",
+        "seccion": "Diapositiva 19: Riesgos y decisiones",
+        "fecha": "Presentación a gerencia del proyecto (recibida el 27-nov-2026)"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica",
+      "naturaleza": "propuesta"
+    },
+    {
+      "id": "HV-43",
+      "titulo": "Evaluación y lecciones aprendidas",
+      "tema": "proyecto",
+      "texto": "PROPUESTA DEL PROYECTO ACADÉMICO, NO APROBADA POR LA EMPRESA. Lo observado: hay registros de novedades y horómetros por equipo, pero el conteo requiere depuración y cruce con el inventario y las órdenes técnicas. Lección principal: el valor no depende del sensor, sino de la calidad del dato, de que alguien atienda cada alerta y de registrar la intervención. Limitaciones: faltan costos, paradas reales, condiciones de operación, compatibilidad y una línea base validada; no hay ahorro ni ROI demostrado. Siguiente paso: presentar una ruta evaluable y pedir aprobación de las validaciones, no declarar el proyecto implementado. Conclusión: el éxito no se medirá por la cantidad de sensores sino por la calidad de las decisiones y el tiempo de inactividad evitado.",
+      "palabras": [
+        "lecciones",
+        "aprendizajes",
+        "conclusion",
+        "conclusiones",
+        "limitaciones",
+        "evaluacion",
+        "siguiente paso",
+        "resultados",
+        "hallazgos",
+        "que aprendieron"
+      ],
+      "fuente": {
+        "tipo": "presentacion",
+        "nombre": "HV_Plan_Gerencial_Mantenimiento_IoT_Diseno_Original.pptx",
+        "seccion": "Diapositiva 20 y 21: Evaluación, aprendizajes y cierre",
+        "fecha": "Presentación a gerencia del proyecto (recibida el 27-nov-2026)"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica",
+      "naturaleza": "propuesta"
+    },
+    {
+      "id": "HV-50",
+      "titulo": "Simulación del piloto: inspecciones, mantenimiento e indicadores",
+      "tema": "simulacion",
+      "texto": "SIMULACIÓN DEL PILOTO: datos de ejemplo para la demostración académica, coherentes con las horas del seguimiento; no son registros reales de Harinera del Valle. Al usarlos, menciona siempre que son de la simulación. Numeración usada en el asistente: Montacargas 1 = COMBUSTION 30, 2 = COMBUSTION 60, 3 = COMBUSTION 596, 4 = ELECTRICA 1 B&R, 5 = ELECTRICA E&M. Horas desde el último preventivo (intervalo de referencia 250 h): M1 210 h, M2 120 h, M3 245 h (va para mantenimiento), M4 90 h, M5 60 h. Última inspección (Semana del 17 al 21 de noviembre de 2026 (simulada)): Montacargas 1 (COMBUSTION 30): Conforme. Sin hallazgos. Niveles, frenos, luces y alarma de reversa correctos. Montacargas 2 (COMBUSTION 60): Con observación. Desgaste leve en llantas traseras; seguir en la próxima inspección. Montacargas 3 (COMBUSTION 596): Con observación. Fuga leve de aceite hidráulico en el cilindro de inclinación; revisar en el próximo preventivo. Montacargas 4 (ELECTRICA 1 B&R): Conforme. Batería al 85% al iniciar turno; bornes limpios. Montacargas 5 (ELECTRICA E&M): Corregido. Alarma de reversa intermitente; se ajustó el conector el mismo día. Báscula Fairbanks: Conforme. Cero estable 5 de 5 días; prueba con peso conocido de 1.000 kg leyó 1.000 kg. Pendiente limpieza del foso. Puerta vehicular corrediza: Con observación. Fotoceldas funcionan. Residuos en el riel 2 de 5 días; apertura promedio de 18 s y unos 180 ciclos al día. Indicadores del Montacargas 3 (COMBUSTION 596), mes simulado del piloto: disponibilidad 96,5 % = (300 − 10,5) / 300 × 100; MTBF 140 h = 280 h / 2 fallas; MTTR 3,5 h = 7 h / 2 correctivos; cumplimiento de preventivos 80 % = 4 / 5; alertas confirmadas 70 % = 7 / 10.",
+      "palabras": [
+        "simulacion",
+        "inspeccion anterior",
+        "ultima inspeccion",
+        "resultados",
+        "proximo mantenimiento",
+        "va para mantenimiento",
+        "montacargas 1",
+        "montacargas 2",
+        "montacargas 3",
+        "montacargas 4",
+        "montacargas 5",
+        "indicadores del piloto",
+        "estado"
+      ],
+      "fuente": {
+        "tipo": "simulacion",
+        "nombre": "Simulación del piloto (datos de ejemplo)",
+        "seccion": "Datos de demostración del proyecto académico, no registros reales",
+        "fecha": "Creada el 27-nov-2026"
+      },
+      "estado": "aprobada",
+      "visibilidad": "publica",
+      "naturaleza": "simulacion"
+    }
+  ]
+}

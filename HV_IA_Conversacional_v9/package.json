@@ -1,0 +1,22 @@
+{
+  "name": "hv-asistente-ia",
+  "version": "5.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Asistente de Inteligencia Operativa de Harinera del Valle (proyecto académico)",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "ingest": "node scripts/ingest-excel.mjs",
+    "build:static": "node scripts/build-static.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0"
+  },
+  "devDependencies": {
+    "exceljs": "4.4.0"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "archivo": "SEGUIMIENTO HOROMETROS MONTACARGAS.xlsx",
+  "hoja": "Consolidado",
+  "rango_equipos": "B3:B7",
+  "rango_horas": "C3:K7",
+  "periodo": "9 semanas: de '8 - 15 Mayo' a '4 - 10 Julio' (sin año en los encabezados)",
+  "origen": "minuta",
+  "nota_origen": "Valores tomados de la minuta del proyecto (27-nov-2026). Se reemplazan automáticamente al ejecutar npm run ingest con el Excel.",
+  "fichas": {
+    "equipos": "HV-11",
+    "horas": "HV-12",
+    "novedades": "HV-13"
+  },
+  "equipos": [
+    {
+      "nombre": "COMBUSTION 30",
+      "tipo": "combustión",
+      "fila": 3,
+      "horas": 481.5,
+      "semanas": null,
+      "numero": 1
+    },
+    {
+      "nombre": "COMBUSTION 60",
+      "tipo": "combustión",
+      "fila": 4,
+      "horas": 482.4,
+      "semanas": null,
+      "numero": 2
+    },
+    {
+      "nombre": "COMBUSTION 596",
+      "tipo": "combustión",
+      "fila": 5,
+      "horas": 630.0,
+      "semanas": null,
+      "numero": 3
+    },
+    {
+      "nombre": "ELECTRICA 1 B&R",
+      "tipo": "eléctrico",
+      "fila": 6,
+      "horas": 217.0,
+      "semanas": null,
+      "numero": 4
+    },
+    {
+      "nombre": "ELECTRICA E&M",
+      "tipo": "eléctrico",
+      "fila": 7,
+      "horas": 116.0,
+      "semanas": null,
+      "numero": 5
+    }
+  ],
+  "advertencias": [
+    "Son los equipos que aparecen en el seguimiento, no el inventario oficial total.",
+    "Las horas son sumas parciales de 9 semanas, no lecturas acumuladas del horómetro.",
+    "Los encabezados semanales no indican año.",
+    "Las novedades del registro no equivalen a fallas."
+  ],
+  "novedades_mes": {
+    "fuente": "Presentación a gerencia, diapositiva 8 (conteo de la hoja REGISTRO FALLAS)",
+    "ficha": "HV-35",
+    "anio": 2026,
+    "meses": [
+      [
+        "Ene",
+        8
+      ],
+      [
+        "Feb",
+        16
+      ],
+      [
+        "Mar",
+        14
+      ],
+      [
+        "Abr",
+        17
+      ],
+      [
+        "May",
+        7
+      ],
+      [
+        "Jun",
+        15
+      ],
+      [
+        "Jul",
+        14
+      ],
+      [
+        "Ago",
+        10
+      ],
+      [
+        "Sep",
+        20
+      ],
+      [
+        "Oct",
+        7
+      ]
+    ],
+    "nota": "Novedades, no fallas verificadas. 7 registros más del 1 al 20 de noviembre; 17 fechas por validar."
+  }
+}

@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: asistente-harinera-del-valle
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node server.mjs
+    healthCheckPath: /healthz
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: ANTHROPIC_MODEL
+        value: claude-opus-5-5
+      - key: HV_EFFORT
+        value: low
