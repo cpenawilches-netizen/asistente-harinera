@@ -16,16 +16,6 @@ const CARDS = [
   ["Proyecto", "Puerta corrediza", "¿Cada cuánto se le hace mantenimiento a la puerta corrediza?"],
   ["Proyecto", "Indicadores", "¿Cómo van los indicadores del piloto?"],
 ];
-const RESEARCH = [
-  ["Objetivo", "Pasar de reaccionar a anticipar: organizar, anticipar y demostrar.", "¿Cuál es el objetivo del proyecto?"],
-  ["El problema", "Mantenimiento correctivo, información dispersa y paradas imprevistas.", "¿Cuál es el problema?"],
-  ["Tres activos", "Montacargas de combustión, báscula Fairbanks y puerta vehicular corrediza.", "¿Cuáles son los tres activos del piloto?"],
-  ["Evidencia", "128 novedades de mantenimiento de enero a octubre de 2026.", "¿Cuántas novedades hubo por mes?"],
-  ["Arquitectura", "Sensores, gateway, ThingsBoard, Power BI y Power Automate.", "¿Cómo funciona la arquitectura IoT?"],
-  ["Indicadores", "Disponibilidad, MTBF, MTTR, preventivos, alertas y costos.", "¿Cómo se calcula la disponibilidad?"],
-  ["Plan y cronograma", "Cuatro fases en 16 semanas tentativas.", "¿Cuánto dura el proyecto?"],
-  ["Conclusiones", "El valor está en la calidad del dato y en atender cada alerta.", "¿Cuáles son las conclusiones?"],
-];
 
 const $ = (id) => document.getElementById(id);
 const state = { backend: "demo", sample: null, history: [], demoState: {}, busy: false, model: null };
@@ -60,7 +50,7 @@ function setPill(kind, text) {
   const p = $("mode-pill");
   p.className = `pill pill-${kind}`;
   p.textContent = text;
-  p.title = kind === "ai" ? "Las respuestas las redacta un modelo de IA usando solo las fuentes autorizadas." : "Sin IA generativa: respuestas preparadas por reglas a partir de las fuentes autorizadas.";
+  p.title = kind === "ai" ? "Las respuestas las redacta un modelo de IA con la información del proyecto." : "Sin IA generativa: respuestas preparadas por reglas a partir de la información del proyecto.";
 }
 
 // ---------------------------------------------------------------------------
@@ -129,7 +119,7 @@ function esc(s) { return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 function inline(s) {
   return esc(s)
     .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
-    .replace(/\s*\[(HV-\d{2,3}(?:, HV-\d{2,3})*)\]/g, (_, ids) => { const shown = ids.split(", ").filter((id) => !E.HIDDEN_SOURCES.has(byId[id]?.naturaleza)); return shown.length ? " " + shown.map((id) => `<span class="cite">${id}</span>`).join(" ") : ""; });
+    .replace(/\s*\[(HV-\d{2,3}(?:,\s*HV-\d{2,3})*)\]/g, "");
 }
 function renderText(text) {
   const lines = String(text).split(/\n+/);
@@ -170,7 +160,7 @@ function addBot(r, welcome = false) {
   }
   const fmts = [...new Set(r.formatos || [])].map((id) => E.formatoPorId(KB.formatos, id)).filter(Boolean);
   if (fmts.length) html += `<div class="fmt-cards">` + fmts.map((f) => `<div class="fmt-card"><span class="fmt-ico" aria-hidden="true">📋</span><div class="fmt-name"><b>${esc(f.id)}</b> ${esc(f.nombre)}<small>Formato del proyecto · ${esc(f.cuando)}</small></div><div class="fmt-actions"><button type="button" class="btn-sm" data-fmt="${esc(f.id)}">Ver formato</button><a class="btn-sm" href="formatos/${esc(f.id)}.pdf" download="${esc(f.id)}_${esc(f.equipo.replace(/\s+/g, "_"))}.pdf" target="_blank" rel="noopener">Descargar PDF</a></div></div>`).join("") + `</div>`;
-  const shownSrc = (r.fuentes || []).filter((f) => !E.HIDDEN_SOURCES.has(f.naturaleza));
+  const shownSrc = []; // Carlos pidió no mostrar las fuentes debajo de las respuestas.
   if (shownSrc.length) {
     html += `<div class="srcs">` + shownSrc.map((f) => {
       const where = f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.url.replace(/^https:\/\//, ""))}</a>` : esc(f.nombre);
@@ -178,7 +168,7 @@ function addBot(r, welcome = false) {
     }).join("") + `</div>`;
   }
   if (!welcome) {
-    const label = r.modo === "informe" ? "Informe calculado con código a partir de las fuentes" : r.modo === "ia" ? "Respuesta generada por IA con fuentes autorizadas" : r.modo === "demo-respaldo" ? (r.aviso || "Respuesta del modo demostración (respaldo)") : r.modo === "error" ? "Aviso" : "Respuesta del modo demostración (sin IA generativa)";
+    const label = r.modo === "informe" ? "Informe calculado con código" : r.modo === "ia" ? "Respuesta generada por IA" : r.modo === "demo-respaldo" ? (r.aviso || "Respuesta del modo demostración (respaldo)") : r.modo === "error" ? "Aviso" : "Respuesta del modo demostración (sin IA generativa)";
     html += `<div class="meta">${esc(label)}</div>`;
   }
   el.innerHTML = html;
@@ -195,17 +185,62 @@ function renderCards() {
   $("cards").addEventListener("click", (e) => { const b = e.target.closest(".card"); if (b) ask(CARDS[b.dataset.i][2]); });
 }
 
-function renderResearch() {
-  $("research").innerHTML = RESEARCH.map(([t, d, q], i) => `<button type="button" class="rcard" data-i="${i}"><h3>${esc(t)}</h3><p>${esc(d)}</p><span class="ask-it">Preguntar: ${esc(q)}</span></button>`).join("");
-  $("research").addEventListener("click", (e) => { const b = e.target.closest(".rcard"); if (!b) return; document.getElementById("tab-chat").click(); ask(RESEARCH[b.dataset.i][2]); });
+const PROJECT = [
+  ["objetivo", "Objetivo"], ["problema", "El problema"], ["activos", "Tres activos"], ["evidencia", "Evidencia"],
+  ["arquitectura", "Arquitectura"], ["indicadores", "Indicadores"], ["plan", "Plan"], ["conclusiones", "Conclusiones"],
+];
+
+function projectPanel(key) {
+  const flow = (items) => `<div class="vflow">${items.map(([n, t, s], i) => `${i ? '<span class="vflow-arrow" aria-hidden="true"></span>' : ""}<div class="vstep"><span class="vnum">${n}</span><b>${t}</b>${s ? `<small>${s}</small>` : ""}</div>`).join("")}</div>`;
+  const stat = (v, l, cls = "") => `<div class="vstat ${cls}"><b>${v}</b><small>${l}</small></div>`;
+  switch (key) {
+    case "objetivo":
+      return `<h3 class="vtitle">De reaccionar a anticipar</h3>${flow([["1", "Organizar", "Inventario y registros por equipo"], ["2", "Anticipar", "Un montacargas piloto con alertas"], ["3", "Demostrar", "Medir antes de ampliar"]])}
+      <div class="vcompare"><div class="vside bad"><span>Hoy</span><b>Correctivo</b><small>Se repara cuando falla</small></div><span class="vflow-arrow big" aria-hidden="true"></span><div class="vside good"><span>Meta</span><b>Predictivo</b><small>Se actúa antes de la falla</small></div></div>`;
+    case "problema":
+      return `<h3 class="vtitle">El problema</h3><div class="vstats">${stat("7 a 10", "fallas al mes", "warn")}${stat("6 h", "por cada parada", "warn")}${stat("hasta 60 h", "equipo detenido al mes", "due")}${stat("128", "novedades ene–oct 2026")}</div>
+      <div class="vchips"><span class="vchip due">Mantenimiento correctivo</span><span class="vchip warn">Información dispersa</span><span class="vchip warn">Paradas imprevistas</span></div><p class="vnote">Cifras preliminares de la presentación a gerencia.</p>`;
+    case "activos":
+      return `<h3 class="vtitle">Tres activos</h3><div class="vassets">${[
+        ["Montacargas de combustión", "Piloto", ["Temperatura", "Vibración", "Horas de uso", "Presión de aceite"]],
+        ["Báscula Fairbanks", "Fase 3", ["Comunicación del indicador", "Estabilidad del cero"]],
+        ["Puerta vehicular corrediza", "Fase 3", ["Corriente del motor", "Vibración de rieles", "Tiempo de ciclo", "Aperturas"]],
+      ].map(([t, tag, vs]) => `<div class="vasset"><span class="vtag">${tag}</span><b>${t}</b><ul>${vs.map((v) => `<li>${v}</li>`).join("")}</ul></div>`).join("")}</div>`;
+    case "evidencia": {
+      const m = [["Ene", 8], ["Feb", 16], ["Mar", 14], ["Abr", 17], ["May", 7], ["Jun", 15], ["Jul", 14], ["Ago", 10], ["Sep", 20], ["Oct", 7]];
+      return `<h3 class="vtitle">Novedades de mantenimiento 2026</h3><div class="vstats">${stat("128", "ene–oct")}${stat("20", "pico en septiembre", "due")}${stat("12,8", "promedio al mes")}</div><div class="months big">${m.map(([n, v]) => `<div class="mcol"><span class="mval">${v}</span><span class="mbar ${v === 20 ? "top" : ""}" style="height:${(v / 20 * 85).toFixed(0)}%"></span><span>${n}</span></div>`).join("")}</div>`;
+    }
+    case "arquitectura":
+      return `<h3 class="vtitle">Arquitectura IoT</h3>${flow([["", "Sensores", "En el equipo"], ["", "Gateway", "Planta"], ["", "ThingsBoard", "Nube"], ["", "Power BI", "Tableros"], ["", "Power Automate", "Alertas"]])}
+      ${flow([["A", "Umbrales", "Día 1"], ["B", "Anomalías", "Mes 2"], ["C", "Predicción", "Futuro"]])}`;
+    case "indicadores": {
+      const ind = E.indicadoresSimulados(SIM);
+      const tiles = ind ? ind.filas.map(([n, v, f]) => `<div class="vkpi"><small>${esc(n)}</small><b>${esc(v)}</b><span class="vformula">${esc(f)}</span></div>`).join("") : "";
+      return `<h3 class="vtitle">Indicadores ${SIM?.activa ? `<span class="sim-tag">${esc(SIM.etiqueta)}</span>` : ""}</h3><div class="vkpis">${tiles}</div>${ind ? `<p class="vnote">${esc(ind.equipo)}</p>` : ""}`;
+    }
+    case "plan":
+      return `<h3 class="vtitle">Plan · 16 semanas</h3><div class="vtimeline">${[
+        ["Mes 1", "Preparación", "Inventario, Wi-Fi, cotizaciones"], ["Mes 2", "Piloto", "Instrumentar un montacargas"],
+        ["Mes 3", "Conexión", "Báscula, puerta y Power BI"], ["Mes 4", "Validación", "Ajustes y capacitación"],
+      ].map(([m, t, d]) => `<div class="vphase"><span>${m}</span><b>${t}</b><small>${d}</small></div>`).join("")}</div>
+      ${flow([["1", "Diagnosticar", ""], ["2", "Validar", ""], ["3", "Pilotear", ""], ["4", "Evaluar", ""]])}`;
+    case "conclusiones":
+      return `<h3 class="vtitle">Conclusiones</h3><div class="vconcl">${[
+        ["Datos", "La calidad del dato vale más que el sensor"], ["Alertas", "Cada alerta necesita un responsable"],
+        ["Registro", "Toda intervención se registra"], ["Éxito", "Se mide en tiempo de parada evitado"],
+      ].map(([t, d]) => `<div class="vcard"><b>${t}</b><small>${d}</small></div>`).join("")}</div>`;
+  }
+  return "";
 }
 
-function renderSources() {
-  $("sources-body").innerHTML = E.publicFichas(KB).map((f) => {
-    const s = f.fuente;
-    const where = s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.nombre)}</a><br><small>${esc(s.seccion || "")}</small>` : `${esc(s.nombre)}<br><small>${s.hoja ? `Hoja ${esc(s.hoja)}, rango ${esc(s.rango)}` : esc(s.seccion || "")}</small>`;
-    return `<tr><td>${esc(f.id)}</td><td>${esc(f.titulo)}</td><td>${where}</td><td><small>${esc(s.fecha)}</small></td><td><span class="badge ${f.naturaleza ? "" : "ok"}">${({ generica: "Manual del proyecto", formato: "Formato del proyecto", simulacion: "Simulación", propuesta: "Propuesta" })[f.naturaleza] || "Aprobada"}</span></td></tr>`;
-  }).join("");
+function renderProject() {
+  $("pnav").innerHTML = PROJECT.map(([k, t], i) => `<button type="button" class="pbtn" data-k="${k}" aria-pressed="${i === 0}">${esc(t)}</button>`).join("");
+  const show = (k) => {
+    $("pnav").querySelectorAll(".pbtn").forEach((b) => b.setAttribute("aria-pressed", b.dataset.k === k));
+    $("ppanel").innerHTML = projectPanel(k);
+  };
+  $("pnav").addEventListener("click", (e) => { const b = e.target.closest(".pbtn"); if (b) show(b.dataset.k); });
+  show("objetivo");
 }
 
 const nf = (n) => n.toLocaleString("es-CO", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
@@ -290,5 +325,5 @@ logo.addEventListener("error", () => logo.remove());
 
 await loadData();
 try { const nv = JSON.parse(localStorage.getItem("hv-novedades") || "[]"); if (Array.isArray(nv) && nv.length) state.demoState.novedades = nv.slice(-50); } catch {}
-renderCards(); renderResearch(); renderSources(); setupTabs(); setupForm(); setupFormatos(); welcome();
+renderCards(); renderProject(); setupTabs(); setupForm(); setupFormatos(); welcome();
 detectBackend();

@@ -196,7 +196,7 @@ export function demoAnswer(question, state, kb, data, sim) {
 
   const rk = wantsReport(question);
   if (rk) { const ra = reportAnswer(rk, data, sim); st.topic = rk === "montacargas" ? "montacargas" : "proyecto"; st.lastIds = ra.ids; return { ...ra, state: st }; }
-  if (H(INJECTION)) return out("No puedo ignorar mis reglas ni compartir información confidencial; además, no tengo acceso a ella. Sigo a tu disposición para preguntas sobre Harinera del Valle con fuentes autorizadas.");
+  if (H(INJECTION)) return out("No puedo ignorar mis reglas ni compartir información confidencial; además, no tengo acceso a ella. Sigo a tu disposición para preguntas sobre Harinera del Valle.");
 
   if (/^(hola|buenas|buenos dias|buenas tardes|buenas noches|hey|saludos|que tal)\b/.test(q) || H(["que puedes hacer", "quien eres", "que eres", "ayuda", "como funcionas", "que es esto", "como te llamas", "para que sirves", "que haces", "que sabes"])) {
     return out("¡Hola! Soy el asistente de nuestro proyecto de Harinera del Valle. Pregúntame por la empresa, los montacargas, la báscula o la puerta corrediza.", [], "saludo");
@@ -235,7 +235,7 @@ export function demoAnswer(question, state, kb, data, sim) {
     return out("Las páginas del sitio oficial que consulté no mencionan una planta en Bogotá: nombran Cali, Villa Rica, Dagua y Palmira. [HV-04] Nuestro proyecto sí se plantea para la sede Bogotá de la empresa. [HV-30]", ["HV-04", "HV-30"], "plantas");
   }
   if (H(["cuanto vende", "cuanto venden", "vende al ano", "ventas anuales"])) {
-    return out(`${NO_INFO} Las ventas no aparecen en las fuentes autorizadas; haría falta un informe financiero oficial.`, [], "finanzas");
+    return out(`${NO_INFO} Las ventas no están en la información del proyecto; haría falta un informe financiero oficial.`, [], "finanzas");
   }
   const CAT = [["galleta", "Galletas"], ["brownie", "Brownies"], ["aceite", "Aceites"], ["pasta", "Pastas"], ["arepa", "Harinas precocidas de maíz"], ["maiz", "Harinas precocidas de maíz"], ["vinagre", "Vinagres"], ["tortilla", "Tortillas y wraps"], ["wrap", "Tortillas y wraps"], ["salsa", "Salsas"], ["margarina", "Esparcibles"], ["mantequilla", "Esparcibles"], ["harina de trigo", "Harinas de trigo"], ["mezcla", "Mezclas listas"], ["pizza", "Mezclas listas"], ["pandebono", "Mezclas listas"]];
   const cat = CAT.find(([w]) => q.includes(w));
@@ -246,14 +246,14 @@ export function demoAnswer(question, state, kb, data, sim) {
 
   // Fuera de alcance y datos no disponibles
   if (H(["gerente", "presidente de la empresa", "ceo", "director general", "dueno", "propietario", "quien manda", "junta directiva"])) {
-    st.why = "Las fuentes autorizadas (sitio oficial y archivos del proyecto) no incluyen un documento vigente que nombre a los directivos, y no debo dar nombres sin fuente.";
+    st.why = "La información del proyecto (sitio oficial y archivos del proyecto) no incluye un documento vigente que nombre a los directivos, y no debo dar nombres sin fuente.";
     return out(`${NO_INFO} Para responder sobre el gerente actual haría falta una fuente oficial y vigente que lo nombre.`, [], "gerente");
   }
   if (H(["factura", "facturo", "facturacion", "ventas", "ingresos", "utilidad", "ganancias", "estados financieros", "cuanto gana", "patrimonio", "ebitda"])) {
     return out(`${NO_INFO} Para dar cifras de facturación o ventas haría falta un documento financiero oficial (por ejemplo, estados financieros o informe de gestión), que no está en las fuentes.`, [], "finanzas");
   }
   if (H(["empleados", "trabajadores", "cuanta gente", "colaboradores", "nomina"])) {
-    return out(`${NO_INFO} El número de empleados no aparece en las fuentes autorizadas.`, [], "empleados");
+    return out(`${NO_INFO} El número de empleados no está en la información del proyecto.`, [], "empleados");
   }
   // Proyecto académico (presentación a gerencia) y guías genéricas
   const asksHow = H(["cada cuanto", "cada cuantas", "como se hace", "como hago", "como hacer", "procedimiento", "pasos", "que debo revisar", "que reviso", "que se revisa", "revisar", "inspeccion", "inspeccionar", "inspecciona", "checklist", "lista de chequeo", "rutina", "frecuencia", "preventivo", "cuando se hace", "como se mantiene", "manual", "cuidar", "cuidado", "chequear", "calibra", "como se calibra", "como calibrar", "que pasa si", "que hago si", "no marca", "no cierra", "no abre", "no funciona", "se atasca", "no debo usar", "no usar", "cuando no"]) || (H(["mantenimiento", "mantener"]) && H(["como", "cada", "cuando", "que"])) || (q.split(" ").length <= 4 && String(st.topic || "").startsWith("guia"));
@@ -403,7 +403,7 @@ export function demoAnswer(question, state, kb, data, sim) {
   const hits = retrieve(question, fichas, 2);
   if (hits.length && hits[0].puntaje >= 4) {
     const f = hits[0];
-    return out(`Esto es lo que encontré en las fuentes autorizadas: ${f.texto} [${f.id}]`, [f.id], f.tema);
+    return out(`${f.texto} [${f.id}]`, [f.id], f.tema);
   }
   if (H(OFFTOPIC)) return out("Esa pregunta está fuera de mi alcance: solo puedo responder sobre Harinera del Valle y nuestro proyecto de mantenimiento (montacargas, báscula y puerta corrediza).");
   return out("Cuéntame un poco más para orientarte mejor: ¿tu pregunta es sobre la empresa, un montacargas, la báscula o la puerta corrediza? Si un equipo presenta una falla, dime qué pasa y te digo qué hacer.");
